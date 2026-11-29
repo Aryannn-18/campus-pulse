@@ -1,0 +1,28 @@
+/* ==========================================================================
+   MEMBER 9: Theme Utility
+   Deliverables: Dark/Light mode CSS classes applied to <body> and theme UI.
+   ========================================================================== */
+
+body.dark-mode {
+  --bg-color: #0f172a;
+  --surface-color: #1e293b;
+  --text-color: #f1f5f9;
+  --muted-text: #cbd5e1;
+  --border-color: #334155;
+  --nav-bg: #020617;
+  --nav-text: #f8fafc;
+}
+
+.theme-toggle-btn {
+  background-color: transparent;
+  color: var(--nav-text);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 6px;
+  padding: 0.35rem 0.75rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.theme-toggle-btn:hover {
+  background-color: rgba(255, 255, 255, 0.14);
+}

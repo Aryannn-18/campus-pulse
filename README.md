@@ -4,6 +4,13 @@ First-semester frontend group project (**HTML / CSS / JavaScript** only).
 
 Live site (after GitHub Pages is enabled): `https://aryannn-18.github.io/campus-pulse/`
 
+> [!IMPORTANT]
+> **MEMBER 9 (THEME UTILITY) — ENHANCEMENT & REQUIREMENTS (`branch: member-9-theme`):**
+> **A basic starter version of `css/theme.css` and `js/theme.js` is already included so the site works out of the box. Your required task is to ENHANCE both files:**
+> - **Upgrade the Theme Switcher UI** (replace the plain button look with a polished toggle switch / icon UI while keeping `id="theme-toggle"` working on every page).
+> - **Expand `body.dark-mode` CSS classes in `css/theme.css`** (add complete Dark/Light mode styling for cards, forms, inputs, buttons, and smooth CSS transitions).
+> - **Verify `js/theme.js` toggle logic** swaps the CSS class on `<body>` and persists cleanly across all 7 pages.
+
 ---
 
 ## Project Structure

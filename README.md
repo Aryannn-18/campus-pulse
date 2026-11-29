@@ -52,7 +52,7 @@ campus-pulse/
 | **3** | GPA Calculator | `@sandhanshived-creator` | `member-3-gpa` | `gpa.html`, `css/gpa.css`, `js/gpa.js` | Input form (up to 6 subjects), DOM JS average calculation & result UI |
 | **4** | Resource Library | `@priyankar-28` | `member-4-resources` | `resources.html`, `css/resources.css`, `js/resources.js` | CSS Grid/Flexbox cards for study materials + JS category filter buttons |
 | **5** | Clubs Showcase | *TBD* | `member-5-clubs` | `clubs.html`, `css/clubs.css`, `js/clubs.js` | Flexbox club cards, JS modal popup for club details, static HTML form |
-| **6** | Events Noticeboard | *TBD (check `subhranshu008`)* | `member-6-events` | `events.html`, `css/events.css`, `js/events.js` | Scrollable event list, styled dates, "Submit an Event" HTML5-validated form |
+| **6** | Events Noticeboard | `@Shubhranshu008` | `member-6-events` | `events.html`, `css/events.css`, `js/events.js` | Scrollable event list, styled dates, "Submit an Event" HTML5-validated form |
 | **7** | Study Timer | *TBD* | `member-7-timer` | `timer.html`, `css/timer.css`, `js/timer.js` | Pomodoro timer using `setInterval()`, Start / Pause / Reset buttons, animations |
 | **8** | Campus Map & FAQ | `@mitkhapandi` | `member-8-map-faq` | `map-faq.html`, `css/map-faq.css`, `js/map-faq.js` | Embedded Google Map `<iframe>` + JS click-event accordion FAQ |
 | **9** | Theme Utility | *TBD* | `member-9-theme` | `css/theme.css`, `js/theme.js` | Dark/Light mode CSS classes on `<body>` + `#theme-toggle` switch logic |

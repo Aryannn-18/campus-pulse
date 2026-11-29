@@ -45,18 +45,18 @@ campus-pulse/
 
 ## Member Work Assignments
 
-| # | Role / Focus Area | Files You Own | Core Deliverables |
-|---|---|---|---|
-| **1** | UI Lead & Shared Layout | `css/global.css` + shared `<header>` / `<footer>` | Standard colors, fonts, buttons, shared nav & footer across pages |
-| **2** | Home Page | `index.html`, `css/home.css` | Hero section, website purpose, static feature overview cards, hover effects |
-| **3** | GPA Calculator | `gpa.html`, `css/gpa.css`, `js/gpa.js` | Input form (up to 6 subjects), DOM JS average calculation & result UI |
-| **4** | Resource Library | `resources.html`, `css/resources.css`, `js/resources.js` | CSS Grid/Flexbox cards for study materials + JS category filter buttons |
-| **5** | Clubs Showcase | `clubs.html`, `css/clubs.css`, `js/clubs.js` | Flexbox club cards, JS modal popup for club details, static HTML form |
-| **6** | Events Noticeboard | `events.html`, `css/events.css`, `js/events.js` | Scrollable event list, styled dates, "Submit an Event" HTML5-validated form |
-| **7** | Study Timer | `timer.html`, `css/timer.css`, `js/timer.js` | Pomodoro timer using `setInterval()`, Start / Pause / Reset buttons, animations |
-| **8** | Campus Map & FAQ | `map-faq.html`, `css/map-faq.css`, `js/map-faq.js` | Embedded Google Map `<iframe>` + JS click-event accordion FAQ |
-| **9** | Theme Utility | `css/theme.css`, `js/theme.js` | Dark/Light mode CSS classes on `<body>` + `#theme-toggle` switch logic |
-| **10** | Integration & Git Lead | Repo, `README.md`, integration, GitHub Pages | Collect files, verify links & image paths, merge PRs, deploy to GitHub Pages |
+| # | Role / Focus Area | GitHub Handle | Branch | Files You Own | Core Deliverables |
+|---|---|---|---|---|---|
+| **1** | UI Lead & Shared Layout | `@dhairyaqagrawal28` | `member-1-layout` | `css/global.css` + shared `<header>` / `<footer>` | Standard colors, fonts, buttons, shared nav & footer across pages |
+| **2** | Home Page | *TBD* | `member-2-home` | `index.html`, `css/home.css` | Hero section, website purpose, static feature overview cards, hover effects |
+| **3** | GPA Calculator | `@sandhanshived-creator` | `member-3-gpa` | `gpa.html`, `css/gpa.css`, `js/gpa.js` | Input form (up to 6 subjects), DOM JS average calculation & result UI |
+| **4** | Resource Library | `@priyankar-28` | `member-4-resources` | `resources.html`, `css/resources.css`, `js/resources.js` | CSS Grid/Flexbox cards for study materials + JS category filter buttons |
+| **5** | Clubs Showcase | *TBD* | `member-5-clubs` | `clubs.html`, `css/clubs.css`, `js/clubs.js` | Flexbox club cards, JS modal popup for club details, static HTML form |
+| **6** | Events Noticeboard | *TBD (check `subhranshu008`)* | `member-6-events` | `events.html`, `css/events.css`, `js/events.js` | Scrollable event list, styled dates, "Submit an Event" HTML5-validated form |
+| **7** | Study Timer | *TBD* | `member-7-timer` | `timer.html`, `css/timer.css`, `js/timer.js` | Pomodoro timer using `setInterval()`, Start / Pause / Reset buttons, animations |
+| **8** | Campus Map & FAQ | `@mitkhapandi` | `member-8-map-faq` | `map-faq.html`, `css/map-faq.css`, `js/map-faq.js` | Embedded Google Map `<iframe>` + JS click-event accordion FAQ |
+| **9** | Theme Utility | *TBD* | `member-9-theme` | `css/theme.css`, `js/theme.js` | Dark/Light mode CSS classes on `<body>` + `#theme-toggle` switch logic |
+| **10** | Integration & Git Lead | `@Aryannn-18` | `main` | Repo, `README.md`, integration, GitHub Pages | Collect files, verify links & image paths, merge PRs, deploy to GitHub Pages |
 
 ---
 
@@ -74,22 +74,22 @@ campus-pulse/
 
 ## How to Contribute (Git Workflow)
 
-1. Accept the GitHub collaborator invite (or fork this repository).
+1. Accept the GitHub collaborator invite sent to your GitHub notifications/email.
 2. Clone the repo:
    ```bash
    git clone https://github.com/Aryannn-18/campus-pulse.git
    cd campus-pulse
    ```
-3. Create your own branch before making edits:
+3. Switch to your assigned branch (already created for you):
    ```bash
-   git checkout -b member-3-gpa
+   git checkout member-3-gpa
    ```
-   *(Replace with your member number and feature name.)*
+   *(Use your exact branch name from the table above.)*
 4. Add your code inside your assigned files and test locally in your browser.
 5. Commit and push your branch:
    ```bash
    git add .
    git commit -m "Add GPA calculator page and logic"
-   git push -u origin member-3-gpa
+   git push origin member-3-gpa
    ```
-6. Open a **Pull Request (PR)** on GitHub into `main`. Member 10 will review and merge it.
+6. Open a **Pull Request (PR)** on GitHub into `main`. Member 10 (`@Aryannn-18`) will review and merge it.

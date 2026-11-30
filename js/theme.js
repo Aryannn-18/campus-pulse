@@ -1,34 +1,40 @@
-/* ==========================================================================
-   *** MEMBER 9 (THEME UTILITY) — ENHANCEMENT & REQUIREMENTS ***
-   STARTER CODE IS ALREADY PROVIDED BELOW SO PAGES DO NOT BREAK.
-   YOUR REQUIREMENTS (ON BRANCH: member-9-theme):
-   1. ENHANCE the Theme Switcher UI (icons / animated toggle state / ARIA).
-   2. KEEP #theme-toggle swapping the `dark-mode` class on <body> across all pages.
-   3. ENSURE theme preference persists cleanly across page navigation.
-   ========================================================================== */
-
-document.addEventListener("DOMContentLoaded", () => {
+document.addEventListener("DOMContentLoaded", function () {
   const toggleBtn = document.getElementById("theme-toggle");
   const savedTheme = localStorage.getItem("campusPulseTheme");
 
-  if (savedTheme === "dark") {
-    document.body.classList.add("dark-mode");
+  function applyTheme(theme) {
+    if (theme === "dark") {
+      document.body.classList.remove("light-mode");
+      document.body.classList.add("dark-mode");
+      if (toggleBtn) {
+        toggleBtn.textContent = "Light Mode";
+        toggleBtn.setAttribute("aria-pressed", "true");
+      }
+    } else {
+      document.body.classList.remove("dark-mode");
+      document.body.classList.add("light-mode");
+      if (toggleBtn) {
+        toggleBtn.textContent = "Dark Mode";
+        toggleBtn.setAttribute("aria-pressed", "false");
+      }
+    }
   }
 
-  const updateLabel = () => {
-    if (!toggleBtn) return;
-    const isDark = document.body.classList.contains("dark-mode");
-    toggleBtn.textContent = isDark ? "Light Mode" : "Dark Mode";
-  };
-
-  updateLabel();
+  if (savedTheme === "dark") {
+    applyTheme("dark");
+  } else {
+    applyTheme("light");
+  }
 
   if (toggleBtn) {
-    toggleBtn.addEventListener("click", () => {
-      document.body.classList.toggle("dark-mode");
-      const isDark = document.body.classList.contains("dark-mode");
-      localStorage.setItem("campusPulseTheme", isDark ? "dark" : "light");
-      updateLabel();
+    toggleBtn.addEventListener("click", function () {
+      if (document.body.classList.contains("dark-mode")) {
+        applyTheme("light");
+        localStorage.setItem("campusPulseTheme", "light");
+      } else {
+        applyTheme("dark");
+        localStorage.setItem("campusPulseTheme", "dark");
+      }
     });
   }
 });

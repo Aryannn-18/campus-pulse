@@ -26,11 +26,11 @@
 | **2** | **Home Page** | *TBD* | `member-2-home` | `index.html`, `css/home.css` | [Guide](#member-2--home-page) |
 | **3** | **GPA Calculator** | `@sandhanshived-creator` | `member-3-gpa` | `gpa.html`, `css/gpa.css`, `js/gpa.js` | [Guide](#member-3--gpa-calculator) |
 | **4** | **Resource Library** | `@priyankar-28` | `member-4-resources` | `resources.html`, `css/resources.css`, `js/resources.js` | [Guide](#member-4--resource-library) |
-| **5** | **Clubs Showcase** | *TBD* | `member-5-clubs` | `clubs.html`, `css/clubs.css`, `js/clubs.js` | [Guide](#member-5--clubs-showcase) |
+| **5** | **Clubs Showcase** | `@Jaskeerat554` | `member-5-clubs` | `clubs.html`, `css/clubs.css`, `js/clubs.js` | [Guide](#member-5--clubs-showcase) |
 | **6** | **Events Noticeboard** | `@Shubhranshu008` | `member-6-events` | `events.html`, `css/events.css`, `js/events.js` | [Guide](#member-6--events-noticeboard) |
 | **7** | **Study Timer** | *TBD* | `member-7-timer` | `timer.html`, `css/timer.css`, `js/timer.js` | [Guide](#member-7--study-timer) |
 | **8** | **Campus Map & FAQ** | `@mitkhapandi` | `member-8-map-faq` | `map-faq.html`, `css/map-faq.css`, `js/map-faq.js` | [Guide](#member-8--campus-map--faq) |
-| **9** | **Theme Utility** | *TBD* | `member-9-theme` | `css/theme.css`, `js/theme.js` | [Guide](#member-9--theme-utility) |
+| **9** | **Theme Utility** | `@angad-codes` | `member-9-theme` | `css/theme.css`, `js/theme.js` | [Guide](#member-9--theme-utility) |
 | **10** | **Integration & Git Lead** | `@Aryannn-18` | `main` | Repo, `README.md`, PRs, GitHub Pages | [Guide](#member-10--integration--git-lead) |
 
 ---
@@ -141,7 +141,7 @@ git checkout member-4-resources
 
 ### Member 5 — Clubs Showcase
 <details open>
-<summary><strong>Assigned to: <em>TBD</em> &nbsp;|&nbsp; Branch: <code>member-5-clubs</code> &nbsp;|&nbsp; Click to toggle</strong></summary>
+<summary><strong>Assigned to: <code>@Jaskeerat554</code> &nbsp;|&nbsp; Branch: <code>member-5-clubs</code> &nbsp;|&nbsp; Click to toggle</strong></summary>
 
 > [!IMPORTANT]
 > **MEMBER 5 (CLUBS SHOWCASE) — REQUIREMENTS (`branch: member-5-clubs`):**  
@@ -241,7 +241,7 @@ git checkout member-8-map-faq
 
 ### Member 9 — Theme Utility
 <details open>
-<summary><strong>Assigned to: <em>TBD</em> &nbsp;|&nbsp; Branch: <code>member-9-theme</code> &nbsp;|&nbsp; Click to toggle</strong></summary>
+<summary><strong>Assigned to: <code>@angad-codes</code> &nbsp;|&nbsp; Branch: <code>member-9-theme</code> &nbsp;|&nbsp; Click to toggle</strong></summary>
 
 > [!IMPORTANT]
 > **MEMBER 9 (THEME UTILITY) — ENHANCEMENT & REQUIREMENTS (`branch: member-9-theme`):**  

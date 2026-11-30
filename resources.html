@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Campus Pulse | Resource Library</title>
   <link rel="stylesheet" href="css/global.css">
   <link rel="stylesheet" href="css/theme.css">
@@ -27,13 +27,232 @@
     </nav>
   </header>
 
-  <main class="container">
-    <!-- MEMBER 4: Resource Library
-         Display study material cards in CSS Grid/Flexbox and filter them
-         with category buttons using js/resources.js. -->
-    <section class="placeholder-box">
-      <h1>Resource Library</h1>
-      <p>Member 4: Build the study material cards and category filter buttons here.</p>
+  <main class="container resources-page">
+    <section class="library-hero">
+      <div class="hero-text">
+        <span class="eyebrow">Study Hub · Module 4</span>
+        <h1>Study Resource Library</h1>
+        <p>
+          Browse verified lecture notes, open textbooks, past exam papers, video
+          tutorials, cheat-sheets and more..
+        </p>
+      </div>
+
+      <div class="library-stats" aria-live="polite">
+        <span id="resource-count" class="count-pill">Showing 9 of 9 resources</span>
+      </div>
+    </section>
+
+    <section class="filter-section" aria-label="Filter study resources by category">
+      <div class="filter-bar" role="group" aria-label="Resource categories">
+        <button type="button" class="filter-btn active" data-category="all" aria-pressed="true">
+          All Resources
+        </button>
+        <button type="button" class="filter-btn" data-category="notes" aria-pressed="false">
+          Lecture Notes
+        </button>
+        <button type="button" class="filter-btn" data-category="textbooks" aria-pressed="false">
+          Textbooks
+        </button>
+        <button type="button" class="filter-btn" data-category="papers" aria-pressed="false">
+          Past Papers
+        </button>
+        <button type="button" class="filter-btn" data-category="videos" aria-pressed="false">
+          Video Lectures
+        </button>
+        <button type="button" class="filter-btn" data-category="cheatsheets" aria-pressed="false">
+          Cheat Sheets
+        </button>
+      </div>
+    </section>
+
+    <section class="resources-section" aria-label="Study materials">
+      <div id="resource-grid" class="resource-grid">
+
+        <article class="resource-card" data-category="notes">
+          <div class="card-top">
+            <span class="badge badge-notes">Lecture Notes</span>
+            <span class="course-tag">CS</span>
+          </div>
+          <h2 class="card-title">Data Structures &amp; Algorithms Complete Notes</h2>
+          <p class="card-desc">
+            Unit-by-unit breakdown covering arrays, linked lists, trees, graphs,
+            sorting algorithms, and Big-O complexity examples.
+          </p>
+          <div class="card-meta">
+            <span>PDF · 42 pages</span>
+            <span>Updated 2026</span>
+          </div>
+          <div class="card-footer">
+            <span class="contributor">By Computer Science Society</span>
+            <a href="#cs101-notes" class="card-btn">Open Resource</a>
+          </div>
+        </article>
+
+        <article class="resource-card" data-category="textbooks">
+          <div class="card-top">
+            <span class="badge badge-textbooks">Textbooks</span>
+            <span class="course-tag">MATH</span>
+          </div>
+          <h2 class="card-title">Multivariable Calculus: Open Student Edition</h2>
+          <p class="card-desc">
+            Free campus-licensed textbook covering partial derivatives, multiple
+            integrals, vector fields, and Stokes' theorem with worked problems.
+          </p>
+          <div class="card-meta">
+            <span>PDF · 380 pages</span>
+            <span>Open Access</span>
+          </div>
+          <div class="card-footer">
+            <span class="contributor">By Dept. of Mathematics</span>
+            <a href="#math201-book" class="card-btn">Open Resource</a>
+          </div>
+        </article>
+
+        <article class="resource-card" data-category="papers">
+          <div class="card-top">
+            <span class="badge badge-papers">Past Papers</span>
+            <span class="course-tag">PHYS</span>
+          </div>
+          <h2 class="card-title">Classical Mechanics Midterm &amp; Final Archive</h2>
+          <p class="card-desc">
+            Five years of previous midterm and final exam papers with step-by-step
+            marking rubrics and common mistake explanations.
+          </p>
+          <div class="card-meta">
+            <span>ZIP / PDF · 6 exams</span>
+            <span>With Solutions</span>
+          </div>
+          <div class="card-footer">
+            <span class="contributor">By Physics Peer Tutors</span>
+            <a href="#phys150-papers" class="card-btn">Open Resource</a>
+          </div>
+        </article>
+
+        <article class="resource-card" data-category="videos">
+          <div class="card-top">
+            <span class="badge badge-videos">Video Lectures</span>
+            <span class="course-tag">BIO </span>
+          </div>
+          <h2 class="card-title">Cellular Respiration &amp; Genetics Walkthroughs</h2>
+          <p class="card-desc">
+            Recorded 15-minute visual review sessions breaking down glycolysis,
+            Krebs cycle, DNA replication, and Punnett square problems.
+          </p>
+          <div class="card-meta">
+            <span>Video · 8 episodes</span>
+            <span>Captions Included</span>
+          </div>
+          <div class="card-footer">
+            <span class="contributor">By Bio Honors Collective</span>
+            <a href="#bio110-videos" class="card-btn">Open Resource</a>
+          </div>
+        </article>
+
+        <article class="resource-card" data-category="cheatsheets">
+          <div class="card-top">
+            <span class="badge badge-cheatsheets">Cheat Sheets</span>
+            <span class="course-tag">STAT</span>
+          </div>
+          <h2 class="card-title">Probability Distributions &amp; Hypothesis Testing Sheet</h2>
+          <p class="card-desc">
+            Two-page printable summary of z-scores, t-tests, chi-square formulas,
+            p-value interpretation, and confidence interval tables.
+          </p>
+          <div class="card-meta">
+            <span>PDF · 2 pages</span>
+            <span>Print-Ready</span>
+          </div>
+          <div class="card-footer">
+            <span class="contributor">By Academic Success Center</span>
+            <a href="#stat120-sheet" class="card-btn">Open Resource</a>
+          </div>
+        </article>
+
+        <article class="resource-card" data-category="notes">
+          <div class="card-top">
+            <span class="badge badge-notes">Lecture Notes</span>
+            <span class="course-tag">ECON</span>
+          </div>
+          <h2 class="card-title">Macroeconomics Policy &amp; Market Graphs Pack</h2>
+          <p class="card-desc">
+            Cleanly illustrated AD-AS models, fiscal vs. monetary policy tables,
+            inflation case studies, and key definitions for finals prep.
+          </p>
+          <div class="card-meta">
+            <span>PDF · 28 pages</span>
+            <span>Annotated</span>
+          </div>
+          <div class="card-footer">
+            <span class="contributor">By Economics Study Group</span>
+            <a href="#econ102-notes" class="card-btn">Open Resource</a>
+          </div>
+        </article>
+
+        <article class="resource-card" data-category="cheatsheets">
+          <div class="card-top">
+            <span class="badge badge-cheatsheets">Cheat Sheets</span>
+            <span class="course-tag">CS</span>
+          </div>
+          <h2 class="card-title">Git, Terminal &amp; Web Dev Quick Reference</h2>
+          <p class="card-desc">
+            Essential command-line shortcuts, CSS Flexbox/Grid properties, and
+            JavaScript DOM methods formatted on a single desk reference card.
+          </p>
+          <div class="card-meta">
+            <span>PDF · 1 page</span>
+            <span>Updated 2026</span>
+          </div>
+          <div class="card-footer">
+            <span class="contributor">By Web Dev Club</span>
+            <a href="#cs210-sheet" class="card-btn">Open Resource</a>
+          </div>
+        </article>
+
+        <article class="resource-card" data-category="papers">
+          <div class="card-top">
+            <span class="badge badge-papers">Past Papers</span>
+            <span class="course-tag">CHEM</span>
+          </div>
+          <h2 class="card-title">Organic Chemistry Reaction Mechanisms Mock Pack</h2>
+          <p class="card-desc">
+            Timed practice quizzes and past finals focusing on SN1/SN2, E1/E2
+            pathways, stereochemistry, and spectroscopy identification.
+          </p>
+          <div class="card-meta">
+            <span>PDF · 54 questions</span>
+            <span>Answer Key Included</span>
+          </div>
+          <div class="card-footer">
+            <span class="contributor">By Chemistry Mentors</span>
+            <a href="#chem105-papers" class="card-btn">Open Resource</a>
+          </div>
+        </article>
+
+        <article class="resource-card" data-category="textbooks">
+          <div class="card-top">
+            <span class="badge badge-textbooks">Textbooks</span>
+            <span class="course-tag">WRIT</span>
+          </div>
+          <h2 class="card-title">Academic Writing, Citations &amp; Research Handbook</h2>
+          <p class="card-desc">
+            Practical handbook on thesis structure, peer-reviewed sourcing,
+            avoiding plagiarism, and APA/MLA formatting templates.
+          </p>
+          <div class="card-meta">
+            <span>Web / PDF · 115 pages</span>
+            <span>Open License</span>
+          </div>
+          <div class="card-footer">
+            <span class="contributor">By Campus Writing Lab</span>
+            <a href="#writ101-book" class="card-btn">Open Resource</a>
+          </div>
+        </article>
+      </div>
+
+      <p id="empty-state" class="empty-state" style="display: none;">
+        No study resources found in this category yet.
+      </p>
     </section>
   </main>
 

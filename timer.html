@@ -28,13 +28,26 @@
   </header>
 
   <main class="container">
-    <!-- MEMBER 7: Study Timer
-         Build a visual Pomodoro timer using setInterval() with Start, Pause,
-         and Reset buttons in js/timer.js. -->
-    <section class="placeholder-box">
-      <h1>Study Timer</h1>
-      <p>Member 7: Build the Pomodoro countdown UI and timer controls here.</p>
-    </section>
+  <section class="timer-page">
+    <h1>Study Timer</h1>
+    <p class="subtitle">Focus for 50 minutes, then take a break.</p>
+
+    <div class="timer-card" id="card">
+      <div class="ring-wrap">
+        <svg class="ring" viewBox="0 0 200 200" aria-hidden="true">
+          <circle class="ring-track" cx="100" cy="100" r="90"></circle>
+          <circle class="ring-progress" id="ring" cx="100" cy="100" r="90"></circle>
+        </svg>
+        <div class="time" id="time" role="timer" aria-live="off">50:00</div>
+      </div>
+
+      <div class="buttons">
+        <button id="start" class="btn btn-primary" type="button">Start</button>
+        <button id="pause" class="btn" type="button">Pause</button>
+        <button id="reset" class="btn" type="button">Reset</button>
+      </div>
+    </div>
+  </section>
   </main>
 
   <footer class="site-footer">

@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Campus Pulse | Events Noticeboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/global.css">
   <link rel="stylesheet" href="css/theme.css">
   <link rel="stylesheet" href="css/events.css">
@@ -27,14 +30,213 @@
     </nav>
   </header>
 
-  <main class="container">
-    <!-- MEMBER 6: Events Noticeboard
-         Build a clean, scrollable list of upcoming campus events and a
-         static "Submit an Event" HTML form with HTML5 validation. -->
-    <section class="placeholder-box">
-      <h1>Events Noticeboard</h1>
-      <p>Member 6: Build the upcoming events list and validated submission form here.</p>
+  <main class="container events-page" id="top">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Make room for something good</p>
+        <h1 id="page-title">Campus life,<br>coming up.</h1>
+        <p>
+          Find your people, try something new, and see what’s happening
+          around campus this week.
+        </p>
+        <a class="hero-link" href="#events">
+          Explore upcoming events <span aria-hidden="true">↓</span>
+        </a>
+      </div>
+
+      <div class="hero-stamp" aria-hidden="true">
+        <span>GOOD THINGS<br>HAPPEN HERE</span>
+      </div>
     </section>
+
+    <div class="content-grid">
+      <section id="events" aria-labelledby="events-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow dark">Find your next thing</p>
+            <h2 id="events-title">Upcoming events</h2>
+            <p class="section-subtitle">A few good reasons to get out there.</p>
+          </div>
+          <span class="count">6 events</span>
+        </div>
+
+        <div class="events-list" tabindex="0"
+             aria-label="Scrollable list of upcoming campus events">
+
+          <article class="event-card">
+            <div class="date-tile">
+              <span class="month">Nov</span>
+              <span class="day">04</span>
+              <span class="year">2026</span>
+            </div>
+            <div class="event-info">
+              <div class="event-meta">
+                <span class="category">Community</span>
+                <span>Wednesday · 4:30 PM</span>
+              </div>
+              <h3>Golden Hour on the Green</h3>
+              <p>Bring a blanket, meet a few new faces, and wind down with music on the quad.</p>
+              <span class="location">⌖ &nbsp;Founders Green</span>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="date-tile">
+              <span class="month">Nov</span>
+              <span class="day">06</span>
+              <span class="year">2026</span>
+            </div>
+            <div class="event-info">
+              <div class="event-meta">
+                <span class="category">Creative</span>
+                <span>Friday · 6:00 PM</span>
+              </div>
+              <h3>Printmaking for the Curious</h3>
+              <p>A relaxed, hands-on intro to linocut printing. All materials provided.</p>
+              <span class="location">⌖ &nbsp;Arts Studio · Room 108</span>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="date-tile">
+              <span class="month">Nov</span>
+              <span class="day">08</span>
+              <span class="year">2026</span>
+            </div>
+            <div class="event-info">
+              <div class="event-meta">
+                <span class="category">Wellness</span>
+                <span>Sunday · 9:00 AM</span>
+              </div>
+              <h3>Easy Morning Run Club</h3>
+              <p>No pace goals, no pressure. Just a scenic loop and coffee with the crew afterward.</p>
+              <span class="location">⌖ &nbsp;Meet at the Rec Center</span>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="date-tile">
+              <span class="month">Nov</span>
+              <span class="day">10</span>
+              <span class="year">2026</span>
+            </div>
+            <div class="event-info">
+              <div class="event-meta">
+                <span class="category">Talk</span>
+                <span>Tuesday · 5:30 PM</span>
+              </div>
+              <h3>Ideas That Make Cities Better</h3>
+              <p>Student designers share small, practical ideas for more welcoming public spaces.</p>
+              <span class="location">⌖ &nbsp;Innovation Hall · Auditorium</span>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="date-tile">
+              <span class="month">Nov</span>
+              <span class="day">12</span>
+              <span class="year">2026</span>
+            </div>
+            <div class="event-info">
+              <div class="event-meta">
+                <span class="category">Food</span>
+                <span>Thursday · 12:00 PM</span>
+              </div>
+              <h3>Little Lunch, Big Welcome</h3>
+              <p>Drop by for a free, friendly lunch hosted by the International Student Collective.</p>
+              <span class="location">⌖ &nbsp;Student Union · Terrace</span>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="date-tile">
+              <span class="month">Nov</span>
+              <span class="day">14</span>
+              <span class="year">2026</span>
+            </div>
+            <div class="event-info">
+              <div class="event-meta">
+                <span class="category">Music</span>
+                <span>Saturday · 7:00 PM</span>
+              </div>
+              <h3>Open Mic Under the Lights</h3>
+              <p>Poetry, songs, comedy, or a first try at something new. The stage is yours.</p>
+              <span class="location">⌖ &nbsp;Amphitheatre</span>
+            </div>
+          </article>
+        </div>
+
+        <p class="scroll-hint">Scroll to see all events <span aria-hidden="true">↓</span></p>
+      </section>
+
+      <aside id="submit" class="form-card" aria-labelledby="form-title">
+        <div class="form-heading-icon" aria-hidden="true">＋</div>
+        <p class="eyebrow dark">For the campus community</p>
+        <h2 id="form-title">Have an event?</h2>
+        <p class="form-intro">Tell the campus about it. We’d love to help spread the word.</p>
+
+        <form id="event-form">
+          <div class="field">
+            <label for="event-name">Event name <span>*</span></label>
+            <input id="event-name" name="event-name" type="text"
+                   placeholder="e.g. Board Games & Boba"
+                   required minlength="3" maxlength="80">
+          </div>
+
+          <div class="two-col">
+            <div class="field">
+              <label for="event-date">Date <span>*</span></label>
+              <input id="event-date" name="event-date" type="date" required>
+            </div>
+            <div class="field">
+              <label for="event-time">Start time <span>*</span></label>
+              <input id="event-time" name="event-time" type="time" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="event-category">Category <span>*</span></label>
+            <select id="event-category" name="event-category" required>
+              <option value="" disabled selected>Choose one</option>
+              <option>Academic</option>
+              <option>Arts &amp; Culture</option>
+              <option>Community</option>
+              <option>Food</option>
+              <option>Music</option>
+              <option>Sports &amp; Wellness</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="event-location">Location <span>*</span></label>
+            <input id="event-location" name="event-location" type="text"
+                   placeholder="Building or campus space"
+                   required maxlength="100">
+          </div>
+
+          <div class="field">
+            <label for="organizer-email">Organizer email <span>*</span></label>
+            <input id="organizer-email" name="organizer-email" type="email"
+                   placeholder="you@college.edu" required>
+          </div>
+
+          <div class="field">
+            <label for="event-description">A little about it</label>
+            <textarea id="event-description" name="event-description"
+                      placeholder="What should people know?"
+                      maxlength="240"></textarea>
+          </div>
+
+          <p class="form-hint">* Required fields</p>
+          <button class="submit-btn" type="submit">
+            Submit an event <span aria-hidden="true">→</span>
+          </button>
+          <p class="form-note">Submissions are reviewed by the campus events team.</p>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </aside>
+    </div>
   </main>
 
   <footer class="site-footer">

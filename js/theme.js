@@ -1,30 +1,40 @@
-/* ==========================================================================
-   MEMBER 9: Theme Utility
-   Deliverables: Swap Dark/Light mode class on <body> when #theme-toggle is clicked.
-   ========================================================================== */
-
-document.addEventListener("DOMContentLoaded", () => {
+document.addEventListener("DOMContentLoaded", function () {
   const toggleBtn = document.getElementById("theme-toggle");
   const savedTheme = localStorage.getItem("campusPulseTheme");
 
-  if (savedTheme === "dark") {
-    document.body.classList.add("dark-mode");
+  function applyTheme(theme) {
+    if (theme === "dark") {
+      document.body.classList.remove("light-mode");
+      document.body.classList.add("dark-mode");
+      if (toggleBtn) {
+        toggleBtn.textContent = "Light Mode";
+        toggleBtn.setAttribute("aria-pressed", "true");
+      }
+    } else {
+      document.body.classList.remove("dark-mode");
+      document.body.classList.add("light-mode");
+      if (toggleBtn) {
+        toggleBtn.textContent = "Dark Mode";
+        toggleBtn.setAttribute("aria-pressed", "false");
+      }
+    }
   }
 
-  const updateLabel = () => {
-    if (!toggleBtn) return;
-    const isDark = document.body.classList.contains("dark-mode");
-    toggleBtn.textContent = isDark ? "Light Mode" : "Dark Mode";
-  };
-
-  updateLabel();
+  if (savedTheme === "dark") {
+    applyTheme("dark");
+  } else {
+    applyTheme("light");
+  }
 
   if (toggleBtn) {
-    toggleBtn.addEventListener("click", () => {
-      document.body.classList.toggle("dark-mode");
-      const isDark = document.body.classList.contains("dark-mode");
-      localStorage.setItem("campusPulseTheme", isDark ? "dark" : "light");
-      updateLabel();
+    toggleBtn.addEventListener("click", function () {
+      if (document.body.classList.contains("dark-mode")) {
+        applyTheme("light");
+        localStorage.setItem("campusPulseTheme", "light");
+      } else {
+        applyTheme("dark");
+        localStorage.setItem("campusPulseTheme", "dark");
+      }
     });
   }
 });

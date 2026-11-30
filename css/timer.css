@@ -1,70 +1,83 @@
-:root {
-  --bg: #eef3f1;
+/* ==========================================================================
+   MEMBER 7: Study Timer
+   Scoped to .timer-page so global navbar/footer and Dark Mode work cleanly.
+   ========================================================================== */
+
+.timer-page {
   --card: #ffffff;
   --ink: #14312b;
   --muted: #5b7770;
   --track: #d8e6e1;
   --accent: #1f7a63;
   --accent-dark: #17604d;
-}
-
-* { box-sizing: border-box; }
-
-body {
-  margin: 0;
-  min-height: 100vh;
-  background: var(--bg);
-  color: var(--ink);
-  font-family: "Segoe UI", system-ui, sans-serif;
-}
-
-.timer-page {
+  --card-shadow: 0 10px 30px rgba(20, 49, 43, 0.12);
   max-width: 480px;
   margin: 0 auto;
   padding: 48px 20px;
   text-align: center;
+  color: var(--ink);
 }
 
-h1 { margin: 0 0 6px; font-size: 2rem; }
-.subtitle { margin: 0 0 28px; color: var(--muted); }
+body.dark-mode .timer-page {
+  --card: #1e293b;
+  --ink: #f1f5f9;
+  --muted: #cbd5e1;
+  --track: #334155;
+  --accent: #34d399;
+  --accent-dark: #10b981;
+  --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
 
-.timer-card {
+.timer-page h1 {
+  margin: 0 0 6px;
+  font-size: 2rem;
+}
+
+.timer-page .subtitle {
+  margin: 0 0 28px;
+  color: var(--muted);
+}
+
+.timer-page .timer-card {
   background: var(--card);
+  border: 1px solid var(--border-color);
   border-radius: 24px;
   padding: 32px 24px;
-  box-shadow: 0 10px 30px rgba(20, 49, 43, 0.12);
+  box-shadow: var(--card-shadow);
 }
 
-.ring-wrap {
+.timer-page .ring-wrap {
   position: relative;
   width: 260px;
   height: 260px;
   margin: 0 auto 28px;
 }
 
-.ring {
+.timer-page .ring {
   width: 100%;
   height: 100%;
-  transform: rotate(-90deg);          
+  transform: rotate(-90deg);
 }
 
-.ring-track,
-.ring-progress {
+.timer-page .ring-track,
+.timer-page .ring-progress {
   fill: none;
   stroke-width: 10;
 }
 
-.ring-track { stroke: var(--track); }
-
-.ring-progress {
-  stroke: var(--accent);
-  stroke-linecap: round;
-  stroke-dasharray: 565.49;           
-  stroke-dashoffset: 0;
-  transition: stroke-dashoffset 1s linear;   
+.timer-page .ring-track {
+  stroke: var(--track);
 }
 
-.time {
+.timer-page .ring-progress {
+  stroke: var(--accent);
+  stroke-linecap: round;
+  stroke-dasharray: 565.49;
+  stroke-dashoffset: 0;
+  transition: stroke-dashoffset 1s linear;
+}
+
+.timer-page .time {
   position: absolute;
   inset: 0;
   display: flex;
@@ -72,17 +85,17 @@ h1 { margin: 0 0 6px; font-size: 2rem; }
   justify-content: center;
   font-size: 3.4rem;
   font-weight: 600;
-  font-variant-numeric: tabular-nums;  
+  font-variant-numeric: tabular-nums;
 }
 
-.buttons {
+.timer-page .buttons {
   display: flex;
   justify-content: center;
   gap: 12px;
   flex-wrap: wrap;
 }
 
-.btn {
+.timer-page .btn {
   padding: 12px 24px;
   font-size: 1rem;
   font-family: inherit;
@@ -94,14 +107,36 @@ h1 { margin: 0 0 6px; font-size: 2rem; }
   transition: background 0.2s, color 0.2s, transform 0.1s;
 }
 
-.btn:hover { background: var(--accent); color: #fff; }
-.btn:active { transform: scale(0.95); }
-.btn:focus-visible { outline: 3px solid var(--accent-dark); outline-offset: 3px; }
+.timer-page .btn:hover {
+  background: var(--accent);
+  color: #ffffff;
+}
 
-.btn-primary { background: var(--accent); color: #fff; }
-.btn-primary:hover { background: var(--accent-dark); border-color: var(--accent-dark); }
+.timer-page .btn:active {
+  transform: scale(0.95);
+}
 
-.timer-card.running .ring-progress {
+.timer-page .btn:focus-visible {
+  outline: 3px solid var(--accent-dark);
+  outline-offset: 3px;
+}
+
+.timer-page .btn-primary {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.timer-page .btn-primary:hover {
+  background: var(--accent-dark);
+  border-color: var(--accent-dark);
+}
+
+body.dark-mode .timer-page .btn-primary,
+body.dark-mode .timer-page .btn:hover {
+  color: #0f172a;
+}
+
+.timer-page .timer-card.running .ring-progress {
   animation: glow 2s ease-in-out infinite;
 }
 
@@ -110,7 +145,7 @@ h1 { margin: 0 0 6px; font-size: 2rem; }
   50%      { filter: drop-shadow(0 0 8px rgba(31, 122, 99, 0.7)); }
 }
 
-.timer-card.done {
+.timer-page .timer-card.done {
   animation: pop 0.6s ease;
 }
 
@@ -121,10 +156,21 @@ h1 { margin: 0 0 6px; font-size: 2rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  * { animation: none !important; transition: none !important; }
+  .timer-page *,
+  .timer-page *::before,
+  .timer-page *::after {
+    animation: none !important;
+    transition: none !important;
+  }
 }
 
 @media (max-width: 380px) {
-  .ring-wrap { width: 220px; height: 220px; }
-  .time { font-size: 2.8rem; }
+  .timer-page .ring-wrap {
+    width: 220px;
+    height: 220px;
+  }
+
+  .timer-page .time {
+    font-size: 2.8rem;
+  }
 }

@@ -23,12 +23,12 @@
 | # | Role / Focus Area | GitHub Handle | Branch | Files You Own | Jump To |
 |---|---|---|---|---|---|
 | **1** | **UI Lead & Shared Layout** | `@dhairyaqagrawal28` | `member-1-layout` | `css/global.css` + shared `<header>` / `<footer>` | [Guide](#member-1--ui-lead--shared-layout) |
-| **2** | **Home Page** | *TBD* | `member-2-home` | `index.html`, `css/home.css` | [Guide](#member-2--home-page) |
+| **2** | **Home Page** | `@yadavjyaarav2008-spec` | `member-2-home` | `index.html`, `css/home.css` | [Guide](#member-2--home-page) |
 | **3** | **GPA Calculator** | `@sandhanshived-creator` | `member-3-gpa` | `gpa.html`, `css/gpa.css`, `js/gpa.js` | [Guide](#member-3--gpa-calculator) |
 | **4** | **Resource Library** | `@priyankar-28` | `member-4-resources` | `resources.html`, `css/resources.css`, `js/resources.js` | [Guide](#member-4--resource-library) |
 | **5** | **Clubs Showcase** | `@Jaskeerat554` | `member-5-clubs` | `clubs.html`, `css/clubs.css`, `js/clubs.js` | [Guide](#member-5--clubs-showcase) |
 | **6** | **Events Noticeboard** | `@Shubhranshu008` | `member-6-events` | `events.html`, `css/events.css`, `js/events.js` | [Guide](#member-6--events-noticeboard) |
-| **7** | **Study Timer** | *TBD* | `member-7-timer` | `timer.html`, `css/timer.css`, `js/timer.js` | [Guide](#member-7--study-timer) |
+| **7** | **Study Timer** | `@raghavsarmandaliiit` | `member-7-timer` | `timer.html`, `css/timer.css`, `js/timer.js` | [Guide](#member-7--study-timer) |
 | **8** | **Campus Map & FAQ** | `@mitkhapandi` | `member-8-map-faq` | `map-faq.html`, `css/map-faq.css`, `js/map-faq.js` | [Guide](#member-8--campus-map--faq) |
 | **9** | **Theme Utility** | `@angad-codes` | `member-9-theme` | `css/theme.css`, `js/theme.js` | [Guide](#member-9--theme-utility) |
 | **10** | **Integration & Git Lead** | `@Aryannn-18` | `main` | Repo, `README.md`, PRs, GitHub Pages | [Guide](#member-10--integration--git-lead) |
@@ -66,7 +66,7 @@ git checkout member-1-layout
 
 ### Member 2 — Home Page
 <details open>
-<summary><strong>Assigned to: <em>TBD</em> &nbsp;|&nbsp; Branch: <code>member-2-home</code> &nbsp;|&nbsp; Click to toggle</strong></summary>
+<summary><strong>Assigned to: <code>@yadavjyaarav2008-spec</code> &nbsp;|&nbsp; Branch: <code>member-2-home</code> &nbsp;|&nbsp; Click to toggle</strong></summary>
 
 > [!IMPORTANT]
 > **MEMBER 2 (HOME PAGE) — REQUIREMENTS (`branch: member-2-home`):**  
@@ -191,7 +191,7 @@ git checkout member-6-events
 
 ### Member 7 — Study Timer
 <details open>
-<summary><strong>Assigned to: <em>TBD</em> &nbsp;|&nbsp; Branch: <code>member-7-timer</code> &nbsp;|&nbsp; Click to toggle</strong></summary>
+<summary><strong>Assigned to: <code>@raghavsarmandaliiit</code> &nbsp;|&nbsp; Branch: <code>member-7-timer</code> &nbsp;|&nbsp; Click to toggle</strong></summary>
 
 > [!IMPORTANT]
 > **MEMBER 7 (STUDY TIMER) — REQUIREMENTS (`branch: member-7-timer`):**  

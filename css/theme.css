@@ -1,32 +1,111 @@
-/* ==========================================================================
-   *** MEMBER 9 (THEME UTILITY) — ENHANCEMENT & REQUIREMENTS ***
-   STARTER CODE IS ALREADY PROVIDED BELOW SO PAGES DO NOT BREAK.
-   YOUR REQUIREMENTS (ON BRANCH: member-9-theme):
-   1. ENHANCE Dark/Light Mode CSS classes on <body> (inputs, cards, borders, etc.).
-   2. ADD smooth CSS transitions when switching between Light and Dark themes.
-   3. UPGRADE `.theme-toggle-btn` into a polished Theme Switcher UI.
-   ========================================================================== */
+body {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.site-header,
+.site-footer,
+.placeholder-box,
+.card,
+input,
+select,
+textarea,
+button {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+body.light-mode {
+  --bg-color: #f8fafc;
+  --surface-color: #ffffff;
+  --text-color: #0f172a;
+  --muted-text: #475569;
+  --primary-color: #2563eb;
+  --primary-hover: #1d4ed8;
+  --border-color: #e2e8f0;
+  --nav-bg: #1e293b;
+  --nav-text: #f8fafc;
+}
 
 body.dark-mode {
   --bg-color: #0f172a;
   --surface-color: #1e293b;
   --text-color: #f1f5f9;
   --muted-text: #cbd5e1;
+  --primary-color: #3b82f6;
+  --primary-hover: #2563eb;
   --border-color: #334155;
   --nav-bg: #020617;
   --nav-text: #f8fafc;
 }
 
+body.dark-mode .card,
+body.dark-mode .placeholder-box {
+  background-color: var(--surface-color);
+  color: var(--text-color);
+  border-color: var(--border-color);
+}
+
+body.dark-mode input,
+body.dark-mode select,
+body.dark-mode textarea {
+  background-color: #0f172a;
+  color: #f1f5f9;
+  border-color: #334155;
+}
+
+body.dark-mode input::placeholder,
+body.dark-mode textarea::placeholder {
+  color: #94a3b8;
+}
+
 .theme-toggle-btn {
-  background-color: transparent;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.12);
   color: var(--nav-text);
   border: 1px solid rgba(255, 255, 255, 0.35);
-  border-radius: 6px;
-  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  padding: 0.4rem 0.9rem 0.4rem 2.75rem;
   font-size: 0.9rem;
+  font-weight: 500;
+  line-height: 1.2;
   cursor: pointer;
 }
 
 .theme-toggle-btn:hover {
-  background-color: rgba(255, 255, 255, 0.14);
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.theme-toggle-btn::before {
+  content: "";
+  position: absolute;
+  left: 0.6rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 28px;
+  height: 16px;
+  border-radius: 999px;
+  background-color: #64748b;
+  transition: background-color 0.3s ease;
+}
+
+.theme-toggle-btn::after {
+  content: "";
+  position: absolute;
+  left: calc(0.6rem + 2px);
+  top: 50%;
+  transform: translate(0, -50%);
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  transition: transform 0.3s ease;
+}
+
+body.dark-mode .theme-toggle-btn::before {
+  background-color: #3b82f6;
+}
+
+body.dark-mode .theme-toggle-btn::after {
+  transform: translate(12px, -50%);
 }

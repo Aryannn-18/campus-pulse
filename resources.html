@@ -3,29 +3,31 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Resource Library | CampusPulse</title>
-  <link rel="stylesheet" href="resources.css" />
+  <title>Campus Pulse | Resource Library</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/resources.css">
+  <script src="js/theme.js" defer></script>
+  <script src="js/resources.js" defer></script>
 </head>
 <body>
   <header class="site-header">
-    <div class="container header-inner">
-      <a href="resources.html" class="brand">
-        <span class="brand-mark" aria-hidden="true">CP</span>
-        <span class="brand-name">CampusPulse</span>
-      </a>
-
-      <nav class="main-nav" aria-label="Primary navigation">
-        <a href="#home" class="nav-link">Home</a>
-        <a href="resources.html" class="nav-link active" aria-current="page">Resource Library</a>
-        <a href="#gpa" class="nav-link">GPA Calculator</a>
-        <a href="#clubs" class="nav-link">Club Directory</a>
-        <a href="#events" class="nav-link">Map &amp; Events</a>
-        <a href="#productivity" class="nav-link">Productivity</a>
-      </nav>
-    </div>
+    <nav class="navbar" aria-label="Primary Navigation">
+      <a class="brand" href="index.html">Campus Pulse</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gpa.html">GPA Calculator</a></li>
+        <li><a href="resources.html" class="active">Resources</a></li>
+        <li><a href="clubs.html">Clubs</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="timer.html">Study Timer</a></li>
+        <li><a href="map-faq.html">Map &amp; FAQ</a></li>
+      </ul>
+      <button id="theme-toggle" class="theme-toggle-btn" type="button">Dark Mode</button>
+    </nav>
   </header>
 
-  <main class="container page-main">
+  <main class="container resources-page">
     <section class="library-hero">
       <div class="hero-text">
         <span class="eyebrow">Study Hub · Module 4</span>
@@ -255,12 +257,7 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>CampusPulse · Student Hub Group Project</p>
-      <p>Resource Library Module</p>
-    </div>
+    <p>&copy; 2026 Campus Pulse &mdash; WDA Frontend Group Project</p>
   </footer>
-
-  <script src="resources.js"></script>
 </body>
 </html>

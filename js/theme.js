@@ -1,6 +1,10 @@
 /* ==========================================================================
-   MEMBER 9: Theme Utility
-   Deliverables: Swap Dark/Light mode class on <body> when #theme-toggle is clicked.
+   *** MEMBER 9 (THEME UTILITY) — ENHANCEMENT & REQUIREMENTS ***
+   STARTER CODE IS ALREADY PROVIDED BELOW SO PAGES DO NOT BREAK.
+   YOUR REQUIREMENTS (ON BRANCH: member-9-theme):
+   1. ENHANCE the Theme Switcher UI (icons / animated toggle state / ARIA).
+   2. KEEP #theme-toggle swapping the `dark-mode` class on <body> across all pages.
+   3. ENSURE theme preference persists cleanly across page navigation.
    ========================================================================== */
 
 document.addEventListener("DOMContentLoaded", () => {

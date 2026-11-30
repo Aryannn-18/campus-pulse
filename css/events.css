@@ -1,4 +1,528 @@
 /* ==========================================================================
    MEMBER 6: Events Noticeboard
-   Add scrollable event list, date badges, and event form styles here.
+   Scrollable event list, date tiles, and validated event submission form.
    ========================================================================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+.events-page {
+  --ink: #182923;
+  --muted: #66756e;
+  --green: #245b46;
+  --green-dark: #183f32;
+  --lime: #d8ee9b;
+  --card: #ffffff;
+  --line: #e5e9e2;
+  --tile-bg: #eef3e8;
+  --pill-bg: #eaf0e7;
+  --category-bg: #f5efe4;
+  --category-ink: #86551f;
+  --location-ink: #42544b;
+  --label-ink: #34473d;
+  --input-bg: #fcfdfb;
+  --input-border: #dce3dc;
+  --placeholder-ink: #a0aaa3;
+  --scrollbar-thumb: #b5c6b9;
+  --shadow: 0 18px 50px rgb(29 51 39 / 7%);
+  font-family: "DM Sans", sans-serif;
+  color: var(--ink);
+  padding-bottom: 3rem;
+}
+
+body.dark-mode .events-page {
+  --ink: #f1f5f9;
+  --muted: #94a3b8;
+  --green: #52b788;
+  --green-dark: #183f32;
+  --lime: #d8ee9b;
+  --card: #1e293b;
+  --line: #334155;
+  --tile-bg: #163026;
+  --pill-bg: #163026;
+  --category-bg: #3b2f1e;
+  --category-ink: #f6c989;
+  --location-ink: #cbd5e1;
+  --label-ink: #e2e8f0;
+  --input-bg: #0f172a;
+  --input-border: #334155;
+  --placeholder-ink: #64748b;
+  --scrollbar-thumb: #475569;
+  --shadow: 0 18px 50px rgb(0 0 0 / 35%);
+}
+
+.events-page h1,
+.events-page h2,
+.events-page h3,
+.events-page p {
+  margin-top: 0;
+}
+
+.events-page h1,
+.events-page h2,
+.events-page h3 {
+  font-family: "Manrope", sans-serif;
+  letter-spacing: -.035em;
+}
+
+.events-page button,
+.events-page input,
+.events-page select,
+.events-page textarea {
+  font: inherit;
+}
+
+.events-page a {
+  color: inherit;
+}
+
+.events-page .hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 320px;
+  padding: clamp(32px, 5vw, 58px);
+  display: flex;
+  align-items: center;
+  border-radius: 24px;
+  color: #fff;
+  background: var(--green-dark);
+  isolation: isolate;
+}
+
+.events-page .hero::before,
+.events-page .hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  border-radius: 50%;
+}
+
+.events-page .hero::before {
+  width: 450px;
+  height: 450px;
+  right: 7%;
+  top: -235px;
+  background: #2b6249;
+}
+
+.events-page .hero::after {
+  width: 275px;
+  height: 275px;
+  right: 18%;
+  bottom: -195px;
+  border: 1px solid rgb(255 255 255 / 19%);
+  box-shadow:
+    0 0 0 36px rgb(255 255 255 / 3%),
+    0 0 0 72px rgb(255 255 255 / 3%);
+}
+
+.events-page .hero-copy {
+  max-width: 620px;
+}
+
+.events-page .eyebrow {
+  margin-bottom: 12px;
+  color: var(--lime);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.events-page .eyebrow.dark {
+  color: var(--green);
+}
+
+.events-page .hero h1 {
+  margin-bottom: 13px;
+  font-size: clamp(40px, 5.5vw, 62px);
+  line-height: 1.03;
+}
+
+.events-page .hero-copy > p:not(.eyebrow) {
+  max-width: 490px;
+  margin-bottom: 22px;
+  color: rgb(255 255 255 / 77%);
+  font-size: 16px;
+}
+
+.events-page .hero-link {
+  display: inline-flex;
+  gap: 12px;
+  align-items: center;
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgb(255 255 255 / 55%);
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.events-page .hero-stamp {
+  position: absolute;
+  right: 9%;
+  bottom: 50px;
+  width: 108px;
+  height: 108px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgb(255 255 255 / 25%);
+  border-radius: 50%;
+  color: var(--lime);
+  text-align: center;
+  font: 700 11px/1.5 "Manrope", sans-serif;
+  transform: rotate(9deg);
+}
+
+.events-page .content-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(300px, .85fr);
+  gap: 28px;
+  align-items: start;
+  margin-top: 36px;
+}
+
+.events-page .section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.events-page .section-heading h2 {
+  margin-bottom: 3px;
+  font-size: 29px;
+}
+
+.events-page .section-heading .eyebrow {
+  margin-bottom: 7px;
+}
+
+.events-page .section-subtitle {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.events-page .count {
+  flex: none;
+  margin-bottom: 5px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: var(--pill-bg);
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.events-page .events-list {
+  max-height: 660px;
+  overflow-y: auto;
+  padding: 2px 8px 2px 2px;
+  scrollbar-color: var(--scrollbar-thumb) transparent;
+  scrollbar-width: thin;
+}
+
+.events-page .event-card {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr);
+  gap: 18px;
+  padding: 19px;
+  margin-bottom: 13px;
+  border: 1px solid var(--line);
+  border-radius: 17px;
+  background: var(--card);
+  box-shadow: 0 4px 14px rgb(29 51 39 / 3%);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.events-page .event-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.events-page .date-tile {
+  min-height: 83px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 13px;
+  background: var(--tile-bg);
+  color: var(--green);
+}
+
+.events-page .date-tile .month {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.events-page .date-tile .day {
+  font: 800 29px/1.05 "Manrope", sans-serif;
+}
+
+.events-page .date-tile .year {
+  font-size: 10px;
+}
+
+.events-page .event-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px 12px;
+  margin-bottom: 6px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.events-page .category {
+  display: inline-flex;
+  padding: 4px 9px;
+  border-radius: 99px;
+  background: var(--category-bg);
+  color: var(--category-ink);
+  font-weight: 700;
+}
+
+.events-page .event-info h3 {
+  margin-bottom: 5px;
+  font-size: 18px;
+  line-height: 1.3;
+}
+
+.events-page .event-info p {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.events-page .location {
+  display: inline-block;
+  margin-top: 9px;
+  color: var(--location-ink);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.events-page .scroll-hint {
+  margin: 9px 4px 0;
+  color: var(--muted);
+  font-size: 11px;
+  text-align: right;
+}
+
+.events-page .form-card {
+  position: sticky;
+  top: 22px;
+  padding: 25px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
+
+.events-page .form-heading-icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 15px;
+  border-radius: 50%;
+  background: var(--tile-bg);
+  color: var(--green);
+  font-size: 21px;
+}
+
+.events-page .form-card h2 {
+  margin-bottom: 5px;
+  font-size: 25px;
+}
+
+.events-page .form-intro {
+  margin-bottom: 20px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.events-page .field {
+  margin-bottom: 14px;
+}
+
+.events-page label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--label-ink);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.events-page label span {
+  color: #ba5e39;
+}
+
+.events-page input,
+.events-page select,
+.events-page textarea {
+  width: 100%;
+  padding: 10px 11px;
+  border: 1px solid var(--input-border);
+  border-radius: 9px;
+  outline: none;
+  background: var(--input-bg);
+  color: var(--ink);
+  font-size: 12px;
+  transition: border .15s, box-shadow .15s;
+}
+
+.events-page input:focus,
+.events-page select:focus,
+.events-page textarea:focus {
+  border-color: #6c9a7c;
+  box-shadow: 0 0 0 3px rgb(108 154 124 / 15%);
+}
+
+.events-page input::placeholder,
+.events-page textarea::placeholder {
+  color: var(--placeholder-ink);
+}
+
+.events-page textarea {
+  min-height: 78px;
+  resize: vertical;
+}
+
+.events-page .two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 11px;
+}
+
+.events-page .form-hint {
+  margin: -3px 0 12px;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.events-page .submit-btn {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 10px;
+  color: #fff;
+  background: #245b46;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background .2s, transform .2s;
+}
+
+.events-page .submit-btn:hover {
+  background: var(--green-dark);
+  transform: translateY(-1px);
+}
+
+.events-page .form-note {
+  margin: 11px 0 0;
+  color: var(--muted);
+  font-size: 10px;
+  text-align: center;
+}
+
+.events-page .form-status {
+  margin: 11px 0 0;
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+@media (max-width: 850px) {
+  .events-page .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .events-page .form-card {
+    position: static;
+  }
+
+  .events-page .events-list {
+    max-height: 600px;
+  }
+}
+
+@media (max-width: 560px) {
+  .events-page .hero {
+    min-height: 300px;
+    align-items: flex-start;
+    padding: 28px 22px;
+    border-radius: 20px;
+  }
+
+  .events-page .hero h1 {
+    font-size: 40px;
+  }
+
+  .events-page .hero-copy > p:not(.eyebrow) {
+    max-width: 320px;
+    font-size: 14px;
+  }
+
+  .events-page .hero-stamp {
+    right: 18px;
+    bottom: 13px;
+    width: 75px;
+    height: 75px;
+    font-size: 8px;
+  }
+
+  .events-page .content-grid {
+    gap: 23px;
+    margin-top: 28px;
+  }
+
+  .events-page .section-heading h2 {
+    font-size: 25px;
+  }
+
+  .events-page .event-card {
+    grid-template-columns: 60px minmax(0, 1fr);
+    gap: 12px;
+    padding: 13px;
+  }
+
+  .events-page .date-tile {
+    min-height: 72px;
+  }
+
+  .events-page .date-tile .day {
+    font-size: 25px;
+  }
+
+  .events-page .event-info h3 {
+    font-size: 16px;
+  }
+
+  .events-page .event-info p {
+    font-size: 12px;
+  }
+
+  .events-page .form-card {
+    padding: 20px 17px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html,
+  .events-page *,
+  .events-page *::before,
+  .events-page *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+}

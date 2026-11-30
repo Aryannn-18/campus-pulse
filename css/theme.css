@@ -1,6 +1,10 @@
 /* ==========================================================================
-   MEMBER 9: Theme Utility
-   Deliverables: Dark/Light mode CSS classes applied to <body> and theme UI.
+   *** MEMBER 9 (THEME UTILITY) — ENHANCEMENT & REQUIREMENTS ***
+   STARTER CODE IS ALREADY PROVIDED BELOW SO PAGES DO NOT BREAK.
+   YOUR REQUIREMENTS (ON BRANCH: member-9-theme):
+   1. ENHANCE Dark/Light Mode CSS classes on <body> (inputs, cards, borders, etc.).
+   2. ADD smooth CSS transitions when switching between Light and Dark themes.
+   3. UPGRADE `.theme-toggle-btn` into a polished Theme Switcher UI.
    ========================================================================== */
 
 body.dark-mode {

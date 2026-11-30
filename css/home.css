@@ -50,6 +50,7 @@ body.dark-mode .home-page {
 }
 
 .home-page .hero h1 {
+  color: #ffffff;
   font-size: 55px;
   line-height: 1.15;
   margin-bottom: 20px;

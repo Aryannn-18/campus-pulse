@@ -140,7 +140,7 @@ img {
   color: var(--nav-text);
   text-align: center;
   padding: 20px;
-  margin-top: 40px;
+  margin-top: auto;
   font-size: 0.95rem;
 }
 

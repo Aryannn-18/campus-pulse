@@ -64,6 +64,7 @@ body.dark-mode .events-page {
 .events-page h3 {
   font-family: "Manrope", sans-serif;
   letter-spacing: -.035em;
+  color: var(--ink);
 }
 
 .events-page button,
@@ -135,6 +136,7 @@ body.dark-mode .events-page {
 }
 
 .events-page .hero h1 {
+  color: #ffffff;
   margin-bottom: 13px;
   font-size: clamp(40px, 5.5vw, 62px);
   line-height: 1.03;

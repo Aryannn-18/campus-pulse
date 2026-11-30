@@ -28,18 +28,12 @@
   </header>
 
   <main class="container">
-    <!-- MEMBER 5: Clubs Showcase
-         Build the directory of student organization cards, modal popups
-         with club details, and a static HTML form using js/clubs.js. -->
     <section class="clubs-intro">
       <h1>Campus Clubs &amp; Societies</h1>
       <p>Discover student organizations, meet your peers, and get involved in campus life!</p>
     </section>
 
-    <!-- Main Directory / Cards Container (CSS Flexbox) -->
     <section class="club-container">
-      
-      <!-- Card 1: Axios (Coding Club) -->
       <div class="club-card" 
            data-name="Axios" 
            data-desc="Learn web development, competitive programming, and participate in hackathons every semester with peer mentors."
@@ -50,7 +44,6 @@
         <button class="view-btn" type="button">View Details</button>
       </div>
 
-      <!-- Card 2: AfterDark (Photography Club) -->
       <div class="club-card" 
            data-name="AfterDark" 
            data-desc="Master manual camera settings, digital photo editing, and join weekly photowalks across campus."
@@ -61,7 +54,6 @@
         <button class="view-btn" type="button">View Details</button>
       </div>
 
-      <!-- Card 3: Estrella (Music Club) -->
       <div class="club-card" 
            data-name="Estrella" 
            data-desc="Jam sessions, open mic nights, acoustic performances, and annual cultural fest concerts for all skill levels."
@@ -72,7 +64,6 @@
         <button class="view-btn" type="button">View Details</button>
       </div>
 
-      <!-- Card 4: Eifer Club (Sports Club) -->
       <div class="club-card" 
            data-name="Eifer Club" 
            data-desc="Organizing campus sports tournaments, daily fitness training sessions, athletics, and inter-college sports meets."
@@ -82,23 +73,15 @@
         <p>Promoting athletics, team sports, fitness, and campus tournaments.</p>
         <button class="view-btn" type="button">View Details</button>
       </div>
-
     </section>
 
-    <!-- Modal Popup (Hidden by default, shown via JS) -->
     <div id="clubModal" class="modal-overlay" role="dialog" aria-modal="true" aria-hidden="true">
       <div class="modal-box">
-        <!-- Close button -->
         <button class="close-btn" id="closeModal" type="button" aria-label="Close Modal">&times;</button>
-
-        <!-- Dynamic details filled by JS -->
         <h2 id="modalTitle">Club Name</h2>
         <p id="modalDesc">Detailed description here.</p>
         <p class="meeting-time"><strong>Meeting Time:</strong> <span id="modalTime"></span></p>
-
         <hr />
-
-        <!-- Static HTML Form (Join this club) -->
         <div class="join-section">
           <h3>Join this Club</h3>
           <form class="join-form" id="clubJoinForm">
@@ -106,12 +89,10 @@
               <label for="studentName">Your Name:</label>
               <input type="text" id="studentName" name="studentName" placeholder="e.g. Alex Smith" required />
             </div>
-
             <div class="form-group">
               <label for="studentEmail">Campus Email:</label>
               <input type="email" id="studentEmail" name="studentEmail" placeholder="e.g. alex@university.edu" required />
             </div>
-
             <button type="submit" class="submit-btn">Submit Application</button>
           </form>
         </div>

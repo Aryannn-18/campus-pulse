@@ -1,12 +1,3 @@
-/* ==========================================================================
-   MEMBER 5: Clubs Showcase
-   Deliverables:
-   1. CSS Flexbox Cards
-   2. JS Modal Popup
-   3. Static HTML Form
-   ========================================================================== */
-
-/* Section Intro */
 .clubs-intro {
   text-align: center;
   margin-bottom: 2rem;
@@ -23,7 +14,6 @@
   font-size: 1rem;
 }
 
-/* 1. Flexbox Club Cards Layout */
 .club-container {
   display: flex;
   flex-wrap: wrap;
@@ -113,7 +103,6 @@
   background-color: var(--primary-hover);
 }
 
-/* 2. JavaScript Modal Popup */
 .modal-overlay {
   display: none;
   position: fixed;
@@ -186,7 +175,6 @@
   margin: 1.2rem 0;
 }
 
-/* 3. Static HTML Form Inside Modal */
 .join-section h3 {
   font-size: 1.1rem;
   margin-bottom: 0.75rem;

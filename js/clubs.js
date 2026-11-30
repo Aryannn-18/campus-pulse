@@ -1,8 +1,3 @@
-/* ==========================================================================
-   MEMBER 5: Clubs Showcase
-   JavaScript modal toggle and dynamic content injection
-   ========================================================================== */
-
 document.addEventListener("DOMContentLoaded", () => {
   const modal = document.getElementById("clubModal");
   const closeModalBtn = document.getElementById("closeModal");
@@ -13,7 +8,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const modalTime = document.getElementById("modalTime");
   const joinForm = document.getElementById("clubJoinForm");
 
-  // 1. Open Modal and populate data on card click
   cards.forEach((card) => {
     card.addEventListener("click", () => {
       const name = card.getAttribute("data-name");
@@ -31,7 +25,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // 2. Close modal when clicking the 'X' button
   if (closeModalBtn && modal) {
     closeModalBtn.addEventListener("click", (event) => {
       event.stopPropagation();
@@ -39,14 +32,12 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // 3. Close modal if user clicks on the backdrop outside the modal box
   window.addEventListener("click", (event) => {
     if (event.target === modal) {
       closeClubModal();
     }
   });
 
-  // 4. Close modal on Escape key press (keyboard accessibility)
   window.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && modal && modal.classList.contains("open")) {
       closeClubModal();
@@ -60,7 +51,6 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
-  // 5. Handle static form submit
   if (joinForm) {
     joinForm.addEventListener("submit", (event) => {
       event.preventDefault();

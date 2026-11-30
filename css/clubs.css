@@ -1,4 +1,239 @@
 /* ==========================================================================
    MEMBER 5: Clubs Showcase
-   Add Flexbox club card styles, modal popup styles, and form styles here.
+   Deliverables:
+   1. CSS Flexbox Cards
+   2. JS Modal Popup
+   3. Static HTML Form
    ========================================================================== */
+
+/* Section Intro */
+.clubs-intro {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.clubs-intro h1 {
+  font-size: 2rem;
+  color: var(--text-color);
+  margin-bottom: 0.5rem;
+}
+
+.clubs-intro p {
+  color: var(--muted-text);
+  font-size: 1rem;
+}
+
+/* 1. Flexbox Club Cards Layout */
+.club-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.club-card {
+  background-color: var(--surface-color);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  width: 260px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.club-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.club-tag {
+  align-self: flex-start;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.65rem;
+  border-radius: 20px;
+  margin-bottom: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.club-tag.tech {
+  background-color: #e0e7ff;
+  color: #4338ca;
+}
+
+.club-tag.creative {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+
+.club-tag.arts {
+  background-color: #fce7f3;
+  color: #be185d;
+}
+
+.club-tag.sports {
+  background-color: #d1fae5;
+  color: #047857;
+}
+
+.club-card h2 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-color);
+}
+
+.club-card p {
+  color: var(--muted-text);
+  font-size: 0.92rem;
+  line-height: 1.45;
+  margin-bottom: 1.2rem;
+  flex-grow: 1;
+}
+
+.view-btn {
+  background-color: var(--primary-color);
+  color: #ffffff;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  width: 100%;
+}
+
+.view-btn:hover {
+  background-color: var(--primary-hover);
+}
+
+/* 2. JavaScript Modal Popup */
+.modal-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.55);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 1rem;
+}
+
+.modal-overlay.open {
+  display: flex;
+}
+
+.modal-box {
+  background-color: var(--surface-color);
+  color: var(--text-color);
+  padding: 2rem;
+  border-radius: 14px;
+  max-width: 460px;
+  width: 100%;
+  position: relative;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  border: 1px solid var(--border-color);
+}
+
+.close-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1.25rem;
+  background: none;
+  border: none;
+  font-size: 1.75rem;
+  line-height: 1;
+  color: var(--muted-text);
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  color: var(--text-color);
+}
+
+.modal-box h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.6rem;
+  padding-right: 1.5rem;
+  color: var(--text-color);
+}
+
+.modal-box #modalDesc {
+  color: var(--muted-text);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 0.75rem;
+}
+
+.meeting-time {
+  font-size: 0.9rem;
+  color: var(--text-color);
+  margin-bottom: 1rem;
+}
+
+.modal-box hr {
+  border: none;
+  border-top: 1px solid var(--border-color);
+  margin: 1.2rem 0;
+}
+
+/* 3. Static HTML Form Inside Modal */
+.join-section h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.75rem;
+  color: var(--text-color);
+}
+
+.form-group {
+  margin-bottom: 0.85rem;
+}
+
+.join-form label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-color);
+  margin-bottom: 0.25rem;
+}
+
+.join-form input {
+  width: 100%;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+.join-form input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+}
+
+.submit-btn {
+  width: 100%;
+  background-color: #10b981;
+  color: #ffffff;
+  border: none;
+  padding: 0.65rem 1rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+  background-color: #059669;
+}

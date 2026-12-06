@@ -1,4 +1,84 @@
 /* ==========================================================================
    MEMBER 3: GPA Calculator
-   Add styles for the GPA input form and result UI here.
+   Scoped to .gpa-page so global navbar/footer and Dark Mode work cleanly.
    ========================================================================== */
+
+.gpa-page {
+  --gpa-card-bg: #ffffff;
+  --gpa-heading: #2c3e50;
+  --gpa-muted: #555555;
+  --gpa-input-border: #cccccc;
+  --gpa-btn-bg: #3498db;
+  --gpa-btn-hover: #217dbb;
+  --gpa-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+body.dark-mode .gpa-page {
+  --gpa-card-bg: #1e293b;
+  --gpa-heading: #f1f5f9;
+  --gpa-muted: #cbd5e1;
+  --gpa-input-border: #334155;
+  --gpa-btn-bg: #3b82f6;
+  --gpa-btn-hover: #2563eb;
+  --gpa-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.gpa-page .gpa-card {
+  background: var(--gpa-card-bg);
+  border: 1px solid var(--border-color);
+  width: 100%;
+  max-width: 450px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: var(--gpa-shadow);
+  text-align: center;
+}
+
+.gpa-page h1 {
+  color: var(--gpa-heading);
+  margin-bottom: 8px;
+}
+
+.gpa-page p {
+  color: var(--gpa-muted);
+  margin-bottom: 16px;
+}
+
+.gpa-page input {
+  width: 90%;
+  padding: 10px;
+  margin: 8px auto;
+  display: block;
+  border: 1px solid var(--gpa-input-border);
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-size: 0.95rem;
+}
+
+.gpa-page button {
+  background-color: var(--gpa-btn-bg);
+  color: #ffffff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.gpa-page button:hover {
+  background-color: var(--gpa-btn-hover);
+}
+
+.gpa-page #result {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--gpa-heading);
+  line-height: 1.6;
+}

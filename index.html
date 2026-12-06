@@ -1,93 +1,99 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Campus Pulse</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Pulse | Home</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/home.css">
+  <script src="js/theme.js" defer></script>
 </head>
 <body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary Navigation">
+      <a class="brand" href="index.html">Campus Pulse</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="gpa.html">GPA Calculator</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="clubs.html">Clubs</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="timer.html">Study Timer</a></li>
+        <li><a href="map-faq.html">Map &amp; FAQ</a></li>
+      </ul>
+      <button id="theme-toggle" class="theme-toggle-btn" type="button">Dark Mode</button>
+    </nav>
+  </header>
 
-    <header>
-        <nav class="navbar">
-            <h2>Campus<span>Pulse</span></h2>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#features">Features</a></li>
-                <li><a href="#about">About</a></li>
-            </ul>
-        </nav>
-    </header>
-
+  <main class="home-page">
     <section class="hero" id="home">
-        <div class="hero-content">
-            <p class="tagline">WELCOME TO CAMPUS PULSE</p>
-            <h1>Your Campus,<br>One Platform.</h1>
-            <p class="description">
-                Everything a student needs, all in one place.
-                Explore campus resources, events, clubs and more.
-            </p>
-            <a href="#features" class="btn">Explore Features</a>
-        </div>
+      <div class="hero-content">
+        <p class="tagline">WELCOME TO CAMPUS PULSE</p>
+        <h1>Your Campus,<br>One Platform.</h1>
+        <p class="description">
+          Everything a student needs, all in one place.
+          Explore campus resources, events, clubs and more.
+        </p>
+        <a href="#features" class="btn">Explore Features</a>
+      </div>
     </section>
 
     <section class="features" id="features">
-        <h2>Explore Our Features</h2>
-        <p class="subtitle">Everything you need for your college life</p>
+      <h2>Explore Our Features</h2>
+      <p class="subtitle">Everything you need for your college life</p>
 
-        <div class="card-container">
+      <div class="card-container">
+        <a class="card" href="gpa.html">
+          <div class="emoji" aria-hidden="true">📊</div>
+          <h3>GPA Calculator</h3>
+          <p>Calculate your academic performance easily.</p>
+        </a>
 
-            <div class="card">
-                <div class="emoji">📊</div>
-                <h3>GPA Calculator</h3>
-                <p>Calculate your academic performance easily.</p>
-            </div>
+        <a class="card" href="resources.html">
+          <div class="emoji" aria-hidden="true">📚</div>
+          <h3>Resource Library</h3>
+          <p>Find useful study materials in one place.</p>
+        </a>
 
-            <div class="card">
-                <div class="emoji">📚</div>
-                <h3>Resource Library</h3>
-                <p>Find useful study materials in one place.</p>
-            </div>
+        <a class="card" href="clubs.html">
+          <div class="emoji" aria-hidden="true">🎭</div>
+          <h3>Clubs Showcase</h3>
+          <p>Discover different clubs and student communities.</p>
+        </a>
 
-            <div class="card">
-                <div class="emoji">🎭</div>
-                <h3>Clubs Showcase</h3>
-                <p>Discover different clubs and student communities.</p>
-            </div>
+        <a class="card" href="events.html">
+          <div class="emoji" aria-hidden="true">📅</div>
+          <h3>Events Noticeboard</h3>
+          <p>Stay updated with upcoming campus events.</p>
+        </a>
 
-            <div class="card">
-                <div class="emoji">📅</div>
-                <h3>Events Noticeboard</h3>
-                <p>Stay updated with upcoming campus events.</p>
-            </div>
+        <a class="card" href="timer.html">
+          <div class="emoji" aria-hidden="true">⏱️</div>
+          <h3>Study Timer</h3>
+          <p>Manage your study sessions effectively.</p>
+        </a>
 
-            <div class="card">
-                <div class="emoji">⏱️</div>
-                <h3>Study Timer</h3>
-                <p>Manage your study sessions effectively.</p>
-            </div>
-
-            <div class="card">
-                <div class="emoji">📍</div>
-                <h3>Campus Map</h3>
-                <p>Find important locations around your campus.</p>
-            </div>
-
-        </div>
+        <a class="card" href="map-faq.html">
+          <div class="emoji" aria-hidden="true">📍</div>
+          <h3>Campus Map &amp; FAQ</h3>
+          <p>Find important locations around your campus.</p>
+        </a>
+      </div>
     </section>
 
     <section class="about" id="about">
-        <h2>About Campus Pulse</h2>
-        <p>
-            Campus Pulse is a student-focused platform designed
-            to bring useful campus information and resources
-            together in one place.
-        </p>
+      <h2>About Campus Pulse</h2>
+      <p>
+        Campus Pulse is a student-focused platform designed
+        to bring useful campus information and resources
+        together in one place.
+      </p>
     </section>
+  </main>
 
-    <footer>
-        <p>© 2026 Campus Pulse | Made for Students</p>
-    </footer>
-
+  <footer class="site-footer">
+    <p>&copy; 2026 Campus Pulse &mdash; WDA Frontend Group Project</p>
+  </footer>
 </body>
 </html>

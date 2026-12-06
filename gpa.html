@@ -27,13 +27,23 @@
     </nav>
   </header>
 
-  <main class="container">
-    <!-- MEMBER 3: GPA Calculator
-         Create a static HTML form for users to input grades (up to 6 subjects)
-         and display the calculated average using js/gpa.js. -->
-    <section class="placeholder-box">
-      <h1>GPA Calculator</h1>
-      <p>Member 3: Build the 6-subject grade input form and result UI here.</p>
+  <main class="container gpa-page">
+    <section class="gpa-card" aria-labelledby="gpa-title">
+      <h1 id="gpa-title">Grade Calculator</h1>
+      <p>Enter marks for up to 6 subjects (0-100).</p>
+
+      <form id="gradeForm">
+        <input type="number" id="subject1" aria-label="Subject 1 Marks" placeholder="Subject 1 Marks" min="0" max="100">
+        <input type="number" id="subject2" aria-label="Subject 2 Marks" placeholder="Subject 2 Marks" min="0" max="100">
+        <input type="number" id="subject3" aria-label="Subject 3 Marks" placeholder="Subject 3 Marks" min="0" max="100">
+        <input type="number" id="subject4" aria-label="Subject 4 Marks" placeholder="Subject 4 Marks" min="0" max="100">
+        <input type="number" id="subject5" aria-label="Subject 5 Marks" placeholder="Subject 5 Marks" min="0" max="100">
+        <input type="number" id="subject6" aria-label="Subject 6 Marks" placeholder="Subject 6 Marks" min="0" max="100">
+
+        <button type="submit">Calculate Average</button>
+      </form>
+
+      <div id="result" aria-live="polite"></div>
     </section>
   </main>
 

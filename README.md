@@ -51,9 +51,9 @@
 > - **Ensure mobile responsiveness (`flex-wrap` / media queries) for the navigation bar and main container.**
 
 **Core Deliverables Checklist:**
-- [ ] Polished `css/global.css` (colors, fonts, `.btn` styles, `.container`, `.site-header`, `.site-footer`)
-- [ ] Consistent, responsive shared navigation bar and footer across pages
-- [ ] Tested on desktop and mobile screen widths
+- [x] Polished `css/global.css` (colors, fonts, `.btn` styles, `.container`, `.site-header`, `.site-footer`)
+- [x] Consistent, responsive shared navigation bar and footer across pages
+- [x] Tested on desktop and mobile screen widths
 
 **Quick Git Command:**
 ```bash
@@ -76,9 +76,9 @@ git checkout member-1-layout
 > - **Use semantic HTML (`<section>`, `<article>`, `<main>`) and add smooth CSS hover effects in `css/home.css`.**
 
 **Core Deliverables Checklist:**
-- [ ] Hero section in `index.html`
-- [ ] Static feature overview cards with working page links
-- [ ] Clean CSS layout & hover effects in `css/home.css`
+- [x] Hero section in `index.html`
+- [x] Static feature overview cards with working page links
+- [x] Clean CSS layout & hover effects in `css/home.css`
 
 **Quick Git Command:**
 ```bash
@@ -101,9 +101,9 @@ git checkout member-2-home
 > - **Update the result UI on the page dynamically without reloading (handle empty/invalid inputs cleanly).**
 
 **Core Deliverables Checklist:**
-- [ ] HTML input form (up to 6 subjects) in `gpa.html`
-- [ ] Styled calculator card & inputs in `css/gpa.css`
-- [ ] JS arithmetic & DOM result update in `js/gpa.js`
+- [x] HTML input form (up to 6 subjects) in `gpa.html`
+- [x] Styled calculator card & inputs in `css/gpa.css`
+- [x] JS arithmetic & DOM result update in `js/gpa.js`
 
 **Quick Git Command:**
 ```bash
@@ -126,9 +126,9 @@ git checkout member-3-gpa
 > - **Write JavaScript in `js/resources.js` to filter (show/hide) resource cards when category buttons are clicked.**
 
 **Core Deliverables Checklist:**
-- [ ] Static study material cards + filter buttons in `resources.html`
-- [ ] CSS Grid/Flexbox card layout in `css/resources.css`
-- [ ] JS display toggle filter logic in `js/resources.js`
+- [x] Static study material cards + filter buttons in `resources.html`
+- [x] CSS Grid/Flexbox card layout in `css/resources.css`
+- [x] JS display toggle filter logic in `js/resources.js`
 
 **Quick Git Command:**
 ```bash
@@ -151,9 +151,9 @@ git checkout member-4-resources
 > - **Include a static HTML form (e.g., "Join a Club" / club inquiry form).**
 
 **Core Deliverables Checklist:**
-- [ ] Student club cards + modal markup + static HTML form in `clubs.html`
-- [ ] CSS Flexbox cards & modal styling in `css/clubs.css`
-- [ ] JS modal open/close toggle logic in `js/clubs.js`
+- [x] Student club cards + modal markup + static HTML form in `clubs.html`
+- [x] CSS Flexbox cards & modal styling in `css/clubs.css`
+- [x] JS modal open/close toggle logic in `js/clubs.js`
 
 **Quick Git Command:**
 ```bash
@@ -176,9 +176,9 @@ git checkout member-5-clubs
 > - **Optionally add interactive UI feedback in `js/events.js` when the form is submitted.**
 
 **Core Deliverables Checklist:**
-- [ ] Scrollable upcoming events list/table + "Submit an Event" form in `events.html`
-- [ ] CSS styling for dates & scrollable list in `css/events.css`
-- [ ] HTML5 form validation verified in browser
+- [x] Scrollable upcoming events list/table + "Submit an Event" form in `events.html`
+- [x] CSS styling for dates & scrollable list in `css/events.css`
+- [x] HTML5 form validation verified in browser
 
 **Quick Git Command:**
 ```bash
@@ -201,9 +201,9 @@ git checkout member-6-events
 > - **Make functional Start, Pause, and Reset buttons that update the timer DOM cleanly without overlapping intervals.**
 
 **Core Deliverables Checklist:**
-- [ ] Timer display + Start / Pause / Reset buttons in `timer.html`
-- [ ] Timer UI & CSS animations in `css/timer.css`
-- [ ] `setInterval()` countdown + button handlers in `js/timer.js`
+- [x] Timer display + Start / Pause / Reset buttons in `timer.html`
+- [x] Timer UI & CSS animations in `css/timer.css`
+- [x] `setInterval()` countdown + button handlers in `js/timer.js`
 
 **Quick Git Command:**
 ```bash
@@ -226,9 +226,9 @@ git checkout member-7-timer
 > - **Use JavaScript click events in `js/map-faq.js` and CSS transitions in `css/map-faq.css` to expand/collapse FAQ answers.**
 
 **Core Deliverables Checklist:**
-- [ ] Responsive embedded Google Map `<iframe>` + FAQ markup in `map-faq.html`
-- [ ] Map container & accordion CSS transitions in `css/map-faq.css`
-- [ ] JS click-event accordion expand/collapse in `js/map-faq.js`
+- [x] Responsive embedded Google Map `<iframe>` + FAQ markup in `map-faq.html`
+- [x] Map container & accordion CSS transitions in `css/map-faq.css`
+- [x] JS click-event accordion expand/collapse in `js/map-faq.js`
 
 **Quick Git Command:**
 ```bash
@@ -251,9 +251,9 @@ git checkout member-8-map-faq
 > - **Verify `js/theme.js` toggle logic** swaps the CSS class on `<body>` and persists cleanly across all 7 pages.
 
 **Core Deliverables Checklist:**
-- [ ] Enhanced `body.dark-mode` CSS classes & smooth transitions in `css/theme.css`
-- [ ] Polished Theme Switcher UI (`#theme-toggle`)
-- [ ] Verified Dark/Light mode toggling & persistence in `js/theme.js` across all pages
+- [x] Enhanced `body.dark-mode` CSS classes & smooth transitions in `css/theme.css`
+- [x] Polished Theme Switcher UI (`#theme-toggle`)
+- [x] Verified Dark/Light mode toggling & persistence in `js/theme.js` across all pages
 
 **Quick Git Command:**
 ```bash
@@ -279,8 +279,8 @@ git checkout member-9-theme
 - [x] Starter folder structure & shared page links initialized
 - [x] GitHub repository, feature branches, PR template, and `main` protection configured
 - [x] GitHub Pages enabled (`main` / `/`)
-- [ ] Review & merge all Members 1–9 Pull Requests
-- [ ] Final full-site link, image path, and Dark/Light mode verification
+- [x] Review & merge all Members 1–9 Pull Requests
+- [x] Final full-site link, image path, and Dark/Light mode verification
 
 </details>
 

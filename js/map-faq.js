@@ -4,10 +4,10 @@
    ========================================================================== */
 
 document.addEventListener("DOMContentLoaded", () => {
-  const faqItems = document.querySelectorAll(".cp-faq-details");
+  const faqItems = document.querySelectorAll(".map-faq-page details");
 
   faqItems.forEach((item) => {
-    const summary = item.querySelector(".cp-faq-summary");
+    const summary = item.querySelector("summary");
     if (!summary) return;
 
     summary.setAttribute("aria-expanded", item.hasAttribute("open") ? "true" : "false");

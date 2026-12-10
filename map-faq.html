@@ -3,26 +3,46 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Campus Pulse - Map &amp; FAQ</title>
-  <link rel="stylesheet" href="style3.css">
+  <title>Campus Pulse | Campus Map &amp; FAQ</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/map-faq.css">
+  <script src="js/theme.js" defer></script>
+  <script src="js/map-faq.js" defer></script>
 </head>
 <body>
-  <nav>
-    <b>🧭 Campus <span>Pulse</span></b>
-    <div><a href="#map">Map</a><a href="#places">Landmarks</a><a href="#faq">FAQ</a></div>
-  </nav>
-
-  <header>
-    <h1>Campus Map &amp; FAQ</h1>
-    <p>Find key places and quick answers. Help desk: 8 AM – 8 PM</p>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary Navigation">
+      <a class="brand" href="index.html">Campus Pulse</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gpa.html">GPA Calculator</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="clubs.html">Clubs</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="timer.html">Study Timer</a></li>
+        <li><a href="map-faq.html" class="active">Map &amp; FAQ</a></li>
+      </ul>
+      <button id="theme-toggle" class="theme-toggle-btn" type="button">Dark Mode</button>
+    </nav>
   </header>
 
-  <main>
+  <main class="container map-faq-page">
+    <section class="map-hero">
+      <h1>Campus Map &amp; FAQ</h1>
+      <p>Find key places and quick answers. Help desk: 8 AM – 8 PM</p>
+      <div class="sub-nav">
+        <a href="#map">Map</a>
+        <a href="#places">Landmarks</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </section>
+
     <div class="grid">
       <section class="card" id="map">
         <h2>IIIT Lucknow</h2>
         <iframe title="IIIT Lucknow map" loading="lazy" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3561.3062132300342!2d81.0240627!3d26.798376800000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399be37eb0826741%3A0x34d9dd79cdeac7d8!2sIndian%20Institute%20of%20Information%20Technology%2C%20Lucknow!5e0!3m2!1sen!2sin!4v1796016417928!5m2!1sen!2sin"></iframe>
-        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=IIIT+Lucknow" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Indian+Institute+of+Information+Technology+Lucknow" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
       </section>
 
       <section class="card" id="places">
@@ -39,30 +59,36 @@
 
     <section class="card" id="faq">
       <h2>Frequently Asked Questions</h2>
-      <input type="radio" name="filter" id="all" checked><label for="all">All</label>
-      <input type="radio" name="filter" id="fac"><label for="fac">Facilities</label>
-      <input type="radio" name="filter" id="aca"><label for="aca">Academic</label>
-      <input type="radio" name="filter" id="life"><label for="life">Campus Life</label>
+      <div class="faq-filters">
+        <input type="radio" name="filter" id="all" checked><label for="all">All</label>
+        <input type="radio" name="filter" id="fac"><label for="fac">Facilities</label>
+        <input type="radio" name="filter" id="aca"><label for="aca">Academic</label>
+        <input type="radio" name="filter" id="life"><label for="life">Campus Life</label>
 
-      <div class="list">
-        <details class="aca" open><summary>How do I replace a lost ID card?</summary>
-          <p>Apply on the Student Portal, pay ₹200 and visit Room 104, Admin Block.</p></details>
-        <details class="fac"><summary>What are the library hours?</summary>
-          <p>8 AM – 11 PM daily. The reading room is open 24/7 during exams.</p></details>
-        <details class="fac"><summary>How do I connect to Wi-Fi?</summary>
-          <p>Join CampusPulse-Secure or eduroam and log in with your institute email.</p></details>
-        <details class="life"><summary>How do clubs book rooms?</summary>
-          <p>Submit the form at the SAC office 5 working days before the event.</p></details>
-        <details class="life"><summary>Are there shuttles and parking?</summary>
-          <p>Shuttles run every 10 minutes, 7:30 AM – 10:30 PM. Visitors park at Gate 1.</p></details>
-        <details class="fac"><summary>Where is the health center?</summary>
-          <p>Beside the Sports Complex. For an ambulance, dial extension 1100.</p></details>
-        <details class="aca"><summary>Where do I get certificates?</summary>
-          <p>Bonafide: ERP portal. Transcripts: Academic Section, within 2 working days.</p></details>
+        <div class="list">
+          <details class="aca" open><summary>How do I replace a lost ID card?</summary>
+            <p>Apply on the Student Portal, pay ₹200 and visit Room 104, Admin Block.</p></details>
+          <details class="fac"><summary>What are the library hours?</summary>
+            <p>8 AM – 11 PM daily. The reading room is open 24/7 during exams.</p></details>
+          <details class="fac"><summary>How do I connect to Wi-Fi?</summary>
+            <p>Join CampusPulse-Secure or eduroam and log in with your institute email.</p></details>
+          <details class="life"><summary>How do clubs book rooms?</summary>
+            <p>Submit the form at the SAC office 5 working days before the event.</p></details>
+          <details class="life"><summary>Are there shuttles and parking?</summary>
+            <p>Shuttles run every 10 minutes, 7:30 AM – 10:30 PM. Visitors park at Gate 1.</p></details>
+          <details class="fac"><summary>Where is the health center?</summary>
+            <p>Beside the Sports Complex. For an ambulance, dial extension 1100.</p></details>
+          <details class="aca"><summary>Where do I get certificates?</summary>
+            <p>Bonafide: ERP portal. Transcripts: Academic Section, within 2 working days.</p></details>
+        </div>
       </div>
     </section>
+
+    <p class="helpdesk-note">Security: +91 (011) 2659-1000 &middot; helpdesk@campuspulse.edu</p>
   </main>
 
-  <footer>Security: +91 (011) 2659-1000 · helpdesk@campuspulse.edu</footer>
+  <footer class="site-footer">
+    <p>&copy; 2026 Campus Pulse &mdash; WDA Frontend Group Project</p>
+  </footer>
 </body>
 </html>

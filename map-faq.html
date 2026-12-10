@@ -1,330 +1,68 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Campus Pulse | Campus Map &amp; FAQ</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
-
-  <link rel="stylesheet" href="css/global.css" />
-  <link rel="stylesheet" href="css/theme.css" />
-  <link rel="stylesheet" href="css/map-faq.css" />
-  <script src="js/theme.js" defer></script>
-  <script src="js/map-faq.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Pulse - Map &amp; FAQ</title>
+  <link rel="stylesheet" href="style3.css">
 </head>
 <body>
-  <header class="site-header">
-    <nav class="navbar" aria-label="Primary Navigation">
-      <a class="brand" href="index.html">Campus Pulse</a>
-      <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="gpa.html">GPA Calculator</a></li>
-        <li><a href="resources.html">Resources</a></li>
-        <li><a href="clubs.html">Clubs</a></li>
-        <li><a href="events.html">Events</a></li>
-        <li><a href="timer.html">Study Timer</a></li>
-        <li><a href="map-faq.html" class="active">Map &amp; FAQ</a></li>
-      </ul>
-      <button id="theme-toggle" class="theme-toggle-btn" type="button">Dark Mode</button>
-    </nav>
+  <nav>
+    <b>🧭 Campus <span>Pulse</span></b>
+    <div><a href="#map">Map</a><a href="#places">Landmarks</a><a href="#faq">FAQ</a></div>
+  </nav>
+
+  <header>
+    <h1>Campus Map &amp; FAQ</h1>
+    <p>Find key places and quick answers. Help desk: 8 AM – 8 PM</p>
   </header>
 
-  <header class="cp-hero">
-    <div class="container">
-      <div class="row align-items-center g-4">
-        <div class="col-lg-8">
-          <div class="cp-hero-badge mb-3">
-            <i class="bi bi-signpost-split-fill"></i>
-            <span>Campus Navigation &amp; Student Help Desk</span>
-          </div>
-          <h1 class="display-6 mb-2">Campus Map &amp; Frequently Asked Questions</h1>
-          <p class="cp-hero-subtitle mb-0">
-            Explore key academic blocks, libraries, student hubs, and sports arenas across campus—and browse quick answers to everyday student questions.
-          </p>
-        </div>
-        <div class="col-lg-4">
-          <div class="row g-2">
-            <div class="col-6">
-              <div class="cp-stat-pill">
-                <div class="small text-white-50">Campus Landmarks</div>
-                <div class="fs-5 fw-bold" style="color: var(--cp-lime-accent);">5 Key Zones</div>
-              </div>
-            </div>
-            <div class="col-6">
-              <div class="cp-stat-pill">
-                <div class="small text-white-50">Help Desk Hours</div>
-                <div class="fs-5 fw-bold text-white">8 AM – 8 PM</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+  <main>
+    <div class="grid">
+      <section class="card" id="map">
+        <h2>IIIT Lucknow</h2>
+        <iframe title="IIIT Lucknow map" loading="lazy" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3561.3062132300342!2d81.0240627!3d26.798376800000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399be37eb0826741%3A0x34d9dd79cdeac7d8!2sIndian%20Institute%20of%20Information%20Technology%2C%20Lucknow!5e0!3m2!1sen!2sin!4v1796016417928!5m2!1sen!2sin"></iframe>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=IIIT+Lucknow" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+      </section>
+
+      <section class="card" id="places">
+        <h2>Key Landmarks</h2>
+        <ul>
+          <li><b>📚 Library</b><small>8 AM – 11 PM · 4 min walk</small></li>
+          <li><b>💻 Computer Lab</b><small>7 AM – 12 AM · 7 min walk</small></li>
+          <li><b>🏫 Lecture Hall &amp; Science Complex</b><small>7:30 AM – 9 PM · 5 min walk</small></li>
+          <li><b>🏆 Sports Ground</b><small>6 AM – 10 PM · 10 min walk</small></li>
+          <li><b>🏢 Admin Block</b><small>9 AM – 5:30 PM · 2 min walk</small></li>
+        </ul>
+      </section>
     </div>
-  </header>
 
-  <main class="container py-4 py-lg-5">
-    <section id="campus-map-section" class="mb-5" aria-labelledby="map-heading">
-      <div class="row g-4 align-items-stretch">
+    <section class="card" id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <input type="radio" name="filter" id="all" checked><label for="all">All</label>
+      <input type="radio" name="filter" id="fac"><label for="fac">Facilities</label>
+      <input type="radio" name="filter" id="aca"><label for="aca">Academic</label>
+      <input type="radio" name="filter" id="life"><label for="life">Campus Life</label>
 
-        <div class="col-lg-7">
-          <div class="cp-card p-3 p-md-4 h-100 d-flex flex-column">
-            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
-              <div>
-                <span class="cp-section-label d-block mb-1">Interactive Campus Map</span>
-                <h2 id="map-heading" class="h4 fw-bold mb-0">IIIT Lucknow</h2>
-              </div>
-              <span class="cp-lime-pill">
-                <i class="bi bi-pin-map-fill"></i> Gate 1 Main Entry
-              </span>
-            </div>
-
-            <div class="cp-map-frame-wrap flex-grow-1 mb-3">
-              <iframe title="Campus Pulse Google Map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3561.3062132300342!2d81.0240627!3d26.798376800000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399be37eb0826741%3A0x34d9dd79cdeac7d8!2sIndian%20Institute%20of%20Information%20Technology%2C%20Lucknow!5e0!3m2!1sen!2sin!4v1796016417928!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-            </div>
-
-            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 pt-2 border-top" style="border-color: var(--cp-border) !important;">
-              <div class="small cp-muted">
-                <i class="bi bi-info-circle-fill me-1" style="color: var(--cp-green);"></i>
-                Use zoom controls or drag the map to explore nearby hostels and gates.
-              </div>
-              <a
-                href="https://www.google.com/maps/search/?api=1&query=Indian+Institute+of+Information+Technology+Lucknow"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="cp-btn-primary">
-                <i class="bi bi-box-arrow-up-right"></i> Open in Google Maps
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-lg-5" id="campus-directory">
-          <div class="cp-card p-3 p-md-4 h-100">
-            <div class="mb-3">
-              <span class="cp-section-label d-block mb-1">Quick Directory</span>
-              <h2 class="h4 fw-bold mb-1">Key Campus Landmarks</h2>
-              <p class="small cp-muted mb-0">Walking times measured from Main Gate 1 Plaza.</p>
-            </div>
-
-            <div class="d-flex flex-column gap-2">
-
-              <div class="cp-landmark-item">
-                <div class="d-flex justify-content-between align-items-center mb-1">
-                  <span class="cp-category-tag"><i class="bi bi-book-half"></i> Academic &amp; Study</span>
-                  <span class="cp-building-code">BLDG • LIB-01</span>
-                </div>
-                <h3 class="h6 fw-bold mb-1">library</h3>
-                <div class="d-flex flex-wrap justify-content-between small cp-muted">
-                  <span><i class="bi bi-clock me-1"></i>8:00 AM – 11:00 PM</span>
-                  <span><i class="bi bi-person-walking me-1"></i>4 min walk</span>
-                </div>
-              </div>
-
-              <div class="cp-landmark-item">
-                <div class="d-flex justify-content-between align-items-center mb-1">
-                  <span class="cp-category-tag"><i class="bi bi-people-fill"></i> Clubs &amp; Dining</span>
-                  <span class="cp-building-code">BLDG • SAC-02</span>
-                </div>
-                <h3 class="h6 fw-bold mb-1">computer lab</h3>
-                <div class="d-flex flex-wrap justify-content-between small cp-muted">
-                  <span><i class="bi bi-clock me-1"></i>7:00 AM – 12:00 AM</span>
-                  <span><i class="bi bi-person-walking me-1"></i>7 min walk</span>
-                </div>
-              </div>
-
-              <div class="cp-landmark-item">
-                <div class="d-flex justify-content-between align-items-center mb-1">
-                  <span class="cp-category-tag"><i class="bi bi-cpu-fill"></i> Classrooms &amp; Labs</span>
-                  <span class="cp-building-code">BLDG • LHC-03</span>
-                </div>
-                <h3 class="h6 fw-bold mb-1">Lecture Hall &amp; Science Complex</h3>
-                <div class="d-flex flex-wrap justify-content-between small cp-muted">
-                  <span><i class="bi bi-clock me-1"></i>7:30 AM – 9:00 PM</span>
-                  <span><i class="bi bi-person-walking me-1"></i>5 min walk</span>
-                </div>
-              </div>
-
-              <div class="cp-landmark-item">
-                <div class="d-flex justify-content-between align-items-center mb-1">
-                  <span class="cp-category-tag"><i class="bi bi-trophy-fill"></i> Athletics &amp; Wellness</span>
-                  <span class="cp-building-code">BLDG • MSC-04</span>
-                </div>
-                <h3 class="h6 fw-bold mb-1">sports ground</h3>
-                <div class="d-flex flex-wrap justify-content-between small cp-muted">
-                  <span><i class="bi bi-clock me-1"></i>6:00 AM – 10:00 PM</span>
-                  <span><i class="bi bi-person-walking me-1"></i>10 min walk</span>
-                </div>
-              </div>
-
-              <div class="cp-landmark-item">
-                <div class="d-flex justify-content-between align-items-center mb-1">
-                  <span class="cp-category-tag"><i class="bi bi-building-check"></i> Student Services</span>
-                  <span class="cp-building-code">BLDG • ADM-05</span>
-                </div>
-                <h3 class="h6 fw-bold mb-1">Main Administrative Block</h3>
-                <div class="d-flex flex-wrap justify-content-between small cp-muted">
-                  <span><i class="bi bi-clock me-1"></i>9:00 AM – 5:30 PM</span>
-                  <span><i class="bi bi-person-walking me-1"></i>2 min walk</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <section id="faq-section" aria-labelledby="faq-heading">
-      <div class="cp-card p-3 p-md-4 p-lg-5">
-        <div class="row justify-content-between align-items-end g-3 mb-4">
-          <div class="col-lg-7">
-            <span class="cp-section-label d-block mb-1">Student Help Desk</span>
-            <h2 id="faq-heading" class="h3 fw-bold mb-1">Frequently Asked Questions</h2>
-            <p class="cp-muted mb-0">
-              Select a category tab below or click any question to expand its answer.
-            </p>
-          </div>
-          <div class="col-lg-5 text-lg-end">
-            <span class="cp-lime-pill">
-              <i class="bi bi-lightning-charge-fill"></i> Interactive FAQ Accordion
-            </span>
-          </div>
-        </div>
-
-        <div class="cp-faq-filter-wrapper">
-          <input type="radio" name="faq-filter" id="filter-all" class="cp-filter-radio" checked />
-          <input type="radio" name="faq-filter" id="filter-facilities" class="cp-filter-radio" />
-          <input type="radio" name="faq-filter" id="filter-academic" class="cp-filter-radio" />
-          <input type="radio" name="faq-filter" id="filter-campus-life" class="cp-filter-radio" />
-
-          <div class="cp-filter-tabs" role="group" aria-label="Filter FAQs by category">
-            <label for="filter-all" class="cp-filter-label">All Questions (7)</label>
-            <label for="filter-facilities" class="cp-filter-label">Campus Facilities</label>
-            <label for="filter-academic" class="cp-filter-label">Academic &amp; ID</label>
-            <label for="filter-campus-life" class="cp-filter-label">Campus Life &amp; Transport</label>
-          </div>
-
-          <div class="cp-faq-list">
-
-            <details class="cp-faq-details" data-cat="academic" open>
-              <summary class="cp-faq-summary">
-                <div>
-                  <span class="cp-category-tag">Academic &amp; ID</span>
-                  <h3 class="cp-faq-title">How do I apply for or replace a lost Smart Campus ID Card?</h3>
-                </div>
-                <span class="cp-faq-icon" aria-hidden="true">
-                  <i class="bi bi-chevron-down"></i>
-                </span>
-              </summary>
-              <div class="cp-faq-body">
-                Visit Room 104 in the <strong>Main Administrative Block (ADM-05)</strong> between 9:30 AM and 4:30 PM (Monday–Friday) with your semester registration slip. For lost cards, submit the replacement request on the Student Portal and pay the ₹200 re-issuance fee; a temporary gate pass is issued on the spot.
-              </div>
-            </details>
-
-            <details class="cp-faq-details" data-cat="facilities">
-              <summary class="cp-faq-summary">
-                <div>
-                  <span class="cp-category-tag">Campus Facilities</span>
-                  <h3 class="cp-faq-title">What are the Central Library and 24/7 reading hall hours?</h3>
-                </div>
-                <span class="cp-faq-icon" aria-hidden="true">
-                  <i class="bi bi-chevron-down"></i>
-                </span>
-              </summary>
-              <div class="cp-faq-body">
-                Book circulation and reference floors at the <strong>Central Library (LIB-01)</strong> are open daily from <strong>8:00 AM to 11:00 PM</strong>. During mid-semester and end-semester exam weeks, the Ground Floor Reading Room stays open <strong>24/7</strong> with Smart ID card tap-in access.
-              </div>
-            </details>
-
-            <details class="cp-faq-details" data-cat="facilities">
-              <summary class="cp-faq-summary">
-                <div>
-                  <span class="cp-category-tag">Campus Facilities</span>
-                  <h3 class="cp-faq-title">How do I connect my laptop and phone to Campus Eduroam Wi-Fi?</h3>
-                </div>
-                <span class="cp-faq-icon" aria-hidden="true">
-                  <i class="bi bi-chevron-down"></i>
-                </span>
-              </summary>
-              <div class="cp-faq-body">
-                Connect to the <strong>CampusPulse-Secure</strong> or <strong>eduroam</strong> network and log in using your institutional email ID and Kerberos password. If you need assistance configuring certificates on Linux or macOS, visit the Computer Services Centre (CSC) helpdesk.
-              </div>
-            </details>
-
-            <details class="cp-faq-details" data-cat="campus-life">
-              <summary class="cp-faq-summary">
-                <div>
-                  <span class="cp-category-tag">Campus Life &amp; Transport</span>
-                  <h3 class="cp-faq-title">How can student clubs reserve rooms in the Student Activity Center (SAC)?</h3>
-                </div>
-                <span class="cp-faq-icon" aria-hidden="true">
-                  <i class="bi bi-chevron-down"></i>
-                </span>
-              </summary>
-              <div class="cp-faq-body">
-                Registered society secretaries can submit a venue booking form at least <strong>5 working days prior</strong> to their event at the SAC Coordinator Office (BLDG • SAC-02) or via the Campus Pulse Events Noticeboard. Basic sound and projector support are included at no charge.
-              </div>
-            </details>
-
-            <details class="cp-faq-details" data-cat="campus-life">
-              <summary class="cp-faq-summary">
-                <div>
-                  <span class="cp-category-tag">Campus Life &amp; Transport</span>
-                  <h3 class="cp-faq-title">Are campus e-shuttles and visitor parking bays available?</h3>
-                </div>
-                <span class="cp-faq-icon" aria-hidden="true">
-                  <i class="bi bi-chevron-down"></i>
-                </span>
-              </summary>
-              <div class="cp-faq-body">
-                Yes! Eco-friendly electric campus shuttles run every <strong>10 minutes</strong> from 7:30 AM to 10:30 PM connecting Main Gate 1, Hostel Sectors, Lecture Hall Complex, and SAC. Visitors may park in the Gate 1 Visitor Bay after registering at the security desk.
-              </div>
-            </details>
-
-            <details class="cp-faq-details" data-cat="facilities">
-              <summary class="cp-faq-summary">
-                <div>
-                  <span class="cp-category-tag">Campus Facilities</span>
-                  <h3 class="cp-faq-title">Where is the 24/7 Campus Health &amp; Wellness Center located?</h3>
-                </div>
-                <span class="cp-faq-icon" aria-hidden="true">
-                  <i class="bi bi-chevron-down"></i>
-                </span>
-              </summary>
-              <div class="cp-faq-body">
-                The Campus Hospital &amp; Student Counselling Unit is located right beside the <strong>Mittal Sports Complex (MSC-04)</strong> on West Avenue. Emergency ambulance dispatch operates 24/7 via campus extension <strong>1100</strong>.
-              </div>
-            </details>
-
-            <details class="cp-faq-details" data-cat="academic">
-              <summary class="cp-faq-summary">
-                <div>
-                  <span class="cp-category-tag">Academic &amp; ID</span>
-                  <h3 class="cp-faq-title">Where do I collect official transcripts and bonafide certificates?</h3>
-                </div>
-                <span class="cp-faq-icon" aria-hidden="true">
-                  <i class="bi bi-chevron-down"></i>
-                </span>
-              </summary>
-              <div class="cp-faq-body">
-                Digital bonafide certificates are generated instantly through the Student ERP portal. Sealed physical transcripts can be picked up from the <strong>Academic Section (Main Admin Block, Ground Floor, Window 3)</strong> within 2 working days of submitting a request.
-              </div>
-            </details>
-
-          </div>
-        </div>
+      <div class="list">
+        <details class="aca" open><summary>How do I replace a lost ID card?</summary>
+          <p>Apply on the Student Portal, pay ₹200 and visit Room 104, Admin Block.</p></details>
+        <details class="fac"><summary>What are the library hours?</summary>
+          <p>8 AM – 11 PM daily. The reading room is open 24/7 during exams.</p></details>
+        <details class="fac"><summary>How do I connect to Wi-Fi?</summary>
+          <p>Join CampusPulse-Secure or eduroam and log in with your institute email.</p></details>
+        <details class="life"><summary>How do clubs book rooms?</summary>
+          <p>Submit the form at the SAC office 5 working days before the event.</p></details>
+        <details class="life"><summary>Are there shuttles and parking?</summary>
+          <p>Shuttles run every 10 minutes, 7:30 AM – 10:30 PM. Visitors park at Gate 1.</p></details>
+        <details class="fac"><summary>Where is the health center?</summary>
+          <p>Beside the Sports Complex. For an ambulance, dial extension 1100.</p></details>
+        <details class="aca"><summary>Where do I get certificates?</summary>
+          <p>Bonafide: ERP portal. Transcripts: Academic Section, within 2 working days.</p></details>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <p>&copy; 2026 Campus Pulse &mdash; WDA Frontend Group Project</p>
-  </footer>
+  <footer>Security: +91 (011) 2659-1000 · helpdesk@campuspulse.edu</footer>
 </body>
 </html>
